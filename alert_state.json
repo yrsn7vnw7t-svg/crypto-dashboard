@@ -1,3778 +1,3778 @@
 {
   "assets": {
-    "EURC": {
-      "score": 81,
-      "technical_score": 87,
-      "change_1d": 0.12,
-      "change_3d": 0.14,
-      "change_7d": 0.17,
-      "phase": "🟢 Vroeg momentum",
-      "price": 1.0012
-    },
     "USDC": {
-      "score": 80,
-      "technical_score": 78,
-      "change_1d": 0.44,
-      "change_3d": 0.44,
-      "change_7d": 1.3,
+      "score": 74,
+      "technical_score": 70,
+      "change_1d": 0.14,
+      "change_3d": 0.4,
+      "change_7d": 1.32,
       "phase": "🟢 Vroeg momentum",
       "price": 0.9269
     },
-    "MERL": {
-      "score": 76,
-      "technical_score": 81,
-      "change_1d": 5.25,
-      "change_3d": 6.66,
-      "change_7d": 3.06,
-      "phase": "🟢 Vroeg momentum",
-      "price": 0.025317
-    },
-    "MEME": {
-      "score": 72,
-      "technical_score": 80,
-      "change_1d": 9.62,
-      "change_3d": -26.35,
-      "change_7d": 53.94,
-      "phase": "🟢 Vroeg momentum",
-      "price": 0.00039831
-    },
-    "INIT": {
-      "score": 66,
-      "technical_score": 87,
-      "change_1d": 1.25,
-      "change_3d": -0.35,
-      "change_7d": 48.81,
-      "phase": "🟢 Vroeg momentum",
-      "price": 0.088296
-    },
     "SOMI": {
-      "score": 65,
-      "technical_score": 72,
-      "change_1d": -4.95,
-      "change_3d": 6.49,
-      "change_7d": 6.45,
+      "score": 71,
+      "technical_score": 80,
+      "change_1d": 10.13,
+      "change_3d": 7.63,
+      "change_7d": 9.32,
       "phase": "🟡 Neutraal",
-      "price": 0.10846
+      "price": 0.11159
     },
-    "VANA": {
+    "MERL": {
       "score": 63,
-      "technical_score": 65,
-      "change_1d": 7.17,
-      "change_3d": -8.08,
-      "change_7d": 17.14,
-      "phase": "🟢 Vroeg momentum",
-      "price": 0.5702
+      "technical_score": 78,
+      "change_1d": 13.93,
+      "change_3d": 15.37,
+      "change_7d": 8.83,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.026999
+    },
+    "MEGA": {
+      "score": 63,
+      "technical_score": 78,
+      "change_1d": 15.19,
+      "change_3d": 1.12,
+      "change_7d": 6.1,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.03617
     },
     "CT": {
+      "score": 63,
+      "technical_score": 78,
+      "change_1d": 15.93,
+      "change_3d": 4.46,
+      "change_7d": 13.47,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.13032
+    },
+    "CAP": {
       "score": 59,
-      "technical_score": 65,
-      "change_1d": 0.1,
-      "change_3d": -0.59,
-      "change_7d": 12.03,
+      "technical_score": 60,
+      "change_1d": 0.22,
+      "change_3d": -5.14,
+      "change_7d": -3.98,
       "phase": "🟢 Vroeg momentum",
-      "price": 0.12598
-    },
-    "GWEI": {
-      "score": 56,
-      "technical_score": 56,
-      "change_1d": 0.38,
-      "change_3d": -3.42,
-      "change_7d": 0.78,
-      "phase": "🟢 Vroeg momentum",
-      "price": 0.008453
-    },
-    "ZKJ": {
-      "score": 53,
-      "technical_score": 58,
-      "change_1d": -3.85,
-      "change_3d": -11.37,
-      "change_7d": -22.51,
-      "phase": "🟡 Neutraal",
-      "price": 0.002324
-    },
-    "ASTER": {
-      "score": 53,
-      "technical_score": 52,
-      "change_1d": -7.62,
-      "change_3d": -22.01,
-      "change_7d": -24.51,
-      "phase": "🟡 Neutraal",
-      "price": 0.34368
-    },
-    "ZETA": {
-      "score": 53,
-      "technical_score": 52,
-      "change_1d": 3.98,
-      "change_3d": -4.47,
-      "change_7d": -4.16,
-      "phase": "🟢 Vroeg momentum",
-      "price": 0.024373
-    },
-    "ZIG": {
-      "score": 53,
-      "technical_score": 52,
-      "change_1d": -2.75,
-      "change_3d": -10.36,
-      "change_7d": -14.02,
-      "phase": "🟡 Neutraal",
-      "price": 0.023096
-    },
-    "CAKE": {
-      "score": 51,
-      "technical_score": 50,
-      "change_1d": -12.22,
-      "change_3d": -21.41,
-      "change_7d": -20.73,
-      "phase": "🟡 Neutraal",
-      "price": 1.1249
+      "price": 0.0806359
     },
     "SOL": {
-      "score": 51,
-      "technical_score": 39,
-      "change_1d": -15.14,
-      "change_3d": -24.79,
-      "change_7d": -22.28,
+      "score": 59,
+      "technical_score": 49,
+      "change_1d": 4.59,
+      "change_3d": -19.24,
+      "change_7d": -17.5,
+      "phase": "🟢 Vroeg momentum",
+      "price": 53.075
+    },
+    "HYPE": {
+      "score": 59,
+      "technical_score": 49,
+      "change_1d": 1.73,
+      "change_3d": -7.22,
+      "change_7d": -4.11,
+      "phase": "🟢 Vroeg momentum",
+      "price": 54.66
+    },
+    "ADA": {
+      "score": 59,
+      "technical_score": 49,
+      "change_1d": 6.38,
+      "change_3d": -14.85,
+      "change_7d": -14.42,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.11349
+    },
+    "SUI": {
+      "score": 57,
+      "technical_score": 49,
+      "change_1d": 5.95,
+      "change_3d": -15.06,
+      "change_7d": -12.52,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.52221
+    },
+    "NEAR": {
+      "score": 57,
+      "technical_score": 49,
+      "change_1d": 4.53,
+      "change_3d": -10.46,
+      "change_7d": -3.33,
+      "phase": "🟢 Vroeg momentum",
+      "price": 2.6048
+    },
+    "TAO": {
+      "score": 57,
+      "technical_score": 49,
+      "change_1d": 5.09,
+      "change_3d": -20.57,
+      "change_7d": -19.04,
+      "phase": "🟢 Vroeg momentum",
+      "price": 134.14
+    },
+    "AVAX": {
+      "score": 57,
+      "technical_score": 49,
+      "change_1d": 3.15,
+      "change_3d": -15.99,
+      "change_7d": -15.37,
+      "phase": "🟢 Vroeg momentum",
+      "price": 4.9933
+    },
+    "VVV": {
+      "score": 56,
+      "technical_score": 64,
+      "change_1d": 15.1,
+      "change_3d": 1.02,
+      "change_7d": -7.98,
+      "phase": "🟡 Lopend momentum",
+      "price": 21.8712
+    },
+    "ZETA": {
+      "score": 55,
+      "technical_score": 78,
+      "change_1d": 37.6,
+      "change_3d": 8.34,
+      "change_7d": 7.31,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.027171
+    },
+    "ZK": {
+      "score": 55,
+      "technical_score": 78,
+      "change_1d": 37.0,
+      "change_3d": 6.93,
+      "change_7d": 9.83,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.005873
+    },
+    "ESP": {
+      "score": 55,
+      "technical_score": 65,
+      "change_1d": 6.09,
+      "change_3d": -4.73,
+      "change_7d": 18.36,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.073769
+    },
+    "TURBO": {
+      "score": 55,
+      "technical_score": 60,
+      "change_1d": 3.9,
+      "change_3d": -18.36,
+      "change_7d": -17.88,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0004262
+    },
+    "UNI": {
+      "score": 54,
+      "technical_score": 49,
+      "change_1d": 4.07,
+      "change_3d": -21.84,
+      "change_7d": -18.6,
+      "phase": "🟢 Vroeg momentum",
+      "price": 3.4835
+    },
+    "ENA": {
+      "score": 54,
+      "technical_score": 49,
+      "change_1d": 8.19,
+      "change_3d": -17.79,
+      "change_7d": -11.15,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.08161
+    },
+    "WLD": {
+      "score": 54,
+      "technical_score": 49,
+      "change_1d": 5.1,
+      "change_3d": -19.43,
+      "change_7d": -17.83,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.17959
+    },
+    "ARB": {
+      "score": 54,
+      "technical_score": 49,
+      "change_1d": 6.68,
+      "change_3d": -13.15,
+      "change_7d": -7.2,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.09436
+    },
+    "AAVE": {
+      "score": 54,
+      "technical_score": 49,
+      "change_1d": 2.97,
+      "change_3d": -18.38,
+      "change_7d": -14.74,
+      "phase": "🟢 Vroeg momentum",
+      "price": 71.45
+    },
+    "FARTCOIN": {
+      "score": 54,
+      "technical_score": 49,
+      "change_1d": -0.15,
+      "change_3d": -32.7,
+      "change_7d": -26.57,
       "phase": "🟡 Neutraal",
-      "price": 50.265
+      "price": 0.05209
+    },
+    "KAS": {
+      "score": 54,
+      "technical_score": 49,
+      "change_1d": 7.02,
+      "change_3d": -11.84,
+      "change_7d": -12.04,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.020882
+    },
+    "BILL": {
+      "score": 53,
+      "technical_score": 52,
+      "change_1d": 10.2,
+      "change_3d": -39.73,
+      "change_7d": -6.84,
+      "phase": "🟡 Neutraal",
+      "price": 0.003253
+    },
+    "W": {
+      "score": 53,
+      "technical_score": 52,
+      "change_1d": 4.35,
+      "change_3d": -20.32,
+      "change_7d": -17.26,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.006526
+    },
+    "HOT": {
+      "score": 52,
+      "technical_score": 56,
+      "change_1d": 3.02,
+      "change_3d": -15.99,
+      "change_7d": -11.49,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.00024921
+    },
+    "AXL": {
+      "score": 52,
+      "technical_score": 56,
+      "change_1d": 5.25,
+      "change_3d": -27.85,
+      "change_7d": -26.71,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.020477
+    },
+    "ANIME": {
+      "score": 52,
+      "technical_score": 56,
+      "change_1d": 2.91,
+      "change_3d": -16.88,
+      "change_7d": -12.86,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0017014
+    },
+    "MAGIC": {
+      "score": 51,
+      "technical_score": 78,
+      "change_1d": 21.64,
+      "change_3d": -0.53,
+      "change_7d": 6.31,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.063138
+    },
+    "CVC": {
+      "score": 51,
+      "technical_score": 60,
+      "change_1d": 0.12,
+      "change_3d": -20.15,
+      "change_7d": -27.95,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.011287
+    },
+    "SAGA": {
+      "score": 51,
+      "technical_score": 60,
+      "change_1d": 3.47,
+      "change_3d": -20.71,
+      "change_7d": -18.55,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.010134
+    },
+    "AMP": {
+      "score": 51,
+      "technical_score": 60,
+      "change_1d": 5.47,
+      "change_3d": -7.28,
+      "change_7d": -5.2,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0003975
+    },
+    "USDCV": {
+      "score": 50,
+      "technical_score": 59,
+      "change_1d": 0.62,
+      "change_3d": 0.72,
+      "change_7d": 1.58,
+      "phase": "🟡 Neutraal",
+      "price": 0.92858
+    },
+    "SEI": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 8.03,
+      "change_3d": -17.17,
+      "change_7d": -19.62,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.027353
+    },
+    "SQD": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 5.25,
+      "change_3d": -17.35,
+      "change_7d": -8.06,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.010165
+    },
+    "SHIB": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 5.14,
+      "change_3d": -16.66,
+      "change_7d": -14.39,
+      "phase": "🟢 Vroeg momentum",
+      "price": 2.7835e-06
+    },
+    "DRV": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 1.64,
+      "change_3d": -15.17,
+      "change_7d": -2.44,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.31012
+    },
+    "SPX": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 4.61,
+      "change_3d": -16.73,
+      "change_7d": -13.78,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.21171
+    },
+    "VET": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 4.0,
+      "change_3d": -16.92,
+      "change_7d": -17.88,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0035374
+    },
+    "ICP": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 5.61,
+      "change_3d": -20.63,
+      "change_7d": -16.93,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.4416
+    },
+    "LDO": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 4.2,
+      "change_3d": -21.29,
+      "change_7d": -21.3,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.17153
     },
     "ICNT": {
       "score": 50,
       "technical_score": 49,
-      "change_1d": -10.56,
-      "change_3d": -29.92,
-      "change_7d": -20.99,
-      "phase": "🟡 Neutraal",
-      "price": 0.18207
+      "change_1d": 1.66,
+      "change_3d": -26.11,
+      "change_7d": -23.21,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.1828
     },
-    "PROM": {
+    "JUP": {
       "score": 50,
       "technical_score": 49,
-      "change_1d": -2.69,
-      "change_3d": -9.16,
-      "change_7d": -15.59,
-      "phase": "🟡 Neutraal",
-      "price": 3.5655
+      "change_1d": 4.89,
+      "change_3d": -17.18,
+      "change_7d": -18.92,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.17694
     },
-    "LDO": {
+    "ZEUS": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 6.77,
+      "change_3d": -16.23,
+      "change_7d": -0.37,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0038743
+    },
+    "EUL": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 10.56,
+      "change_3d": -20.21,
+      "change_7d": 19.04,
+      "phase": "🟡 Neutraal",
+      "price": 0.7319
+    },
+    "SKY": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 4.25,
+      "change_3d": -14.62,
+      "change_7d": -6.67,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.04002
+    },
+    "MOODENG": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 9.05,
+      "change_3d": -18.28,
+      "change_7d": -14.28,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.022152
+    },
+    "CC": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 8.45,
+      "change_3d": -6.83,
+      "change_7d": -3.79,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.06469
+    },
+    "KAIA": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 6.0,
+      "change_3d": -13.29,
+      "change_7d": -12.15,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.022166
+    },
+    "ETC": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": -0.53,
+      "change_3d": -21.55,
+      "change_7d": -22.99,
+      "phase": "🟡 Neutraal",
+      "price": 4.0121
+    },
+    "CFG": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 6.6,
+      "change_3d": -18.88,
+      "change_7d": -36.16,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.036925
+    },
+    "AKT": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 1.56,
+      "change_3d": -18.83,
+      "change_7d": -17.97,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.35174
+    },
+    "AERO": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 1.59,
+      "change_3d": -17.61,
+      "change_7d": -16.0,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.28903
+    },
+    "JASMY": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 3.23,
+      "change_3d": -14.75,
+      "change_7d": -17.12,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0023623
+    },
+    "NPC": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": -2.89,
+      "change_3d": -18.85,
+      "change_7d": -16.38,
+      "phase": "🟡 Neutraal",
+      "price": 0.0077089
+    },
+    "PYTH": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 5.1,
+      "change_3d": -18.91,
+      "change_7d": -13.17,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.036286
+    },
+    "PARTI": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": -1.81,
+      "change_3d": -17.93,
+      "change_7d": -29.77,
+      "phase": "🟡 Neutraal",
+      "price": 0.02708
+    },
+    "WIF": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 8.95,
+      "change_3d": -11.72,
+      "change_7d": -10.32,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.11197
+    },
+    "BONK": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 6.59,
+      "change_3d": -17.16,
+      "change_7d": -13.91,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.6263e-06
+    },
+    "BOME": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 3.87,
+      "change_3d": -23.11,
+      "change_7d": -13.7,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.00036008
+    },
+    "APT": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 5.72,
+      "change_3d": -13.66,
+      "change_7d": -12.21,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.3014
+    },
+    "ATOM": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 6.18,
+      "change_3d": -13.94,
+      "change_7d": -13.65,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.9214
+    },
+    "CAKE": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 1.58,
+      "change_3d": -17.23,
+      "change_7d": -17.24,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.1671
+    },
+    "VANA": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 8.04,
+      "change_3d": -12.72,
+      "change_7d": 15.82,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.5682
+    },
+    "XDC": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 1.6,
+      "change_3d": -5.78,
+      "change_7d": -3.46,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.022153
+    },
+    "GRT": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 7.43,
+      "change_3d": -11.76,
+      "change_7d": -10.85,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.012972
+    },
+    "STX": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 0.29,
+      "change_3d": -26.83,
+      "change_7d": -27.49,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.17484
+    },
+    "KITE": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 10.89,
+      "change_3d": -9.47,
+      "change_7d": -26.99,
+      "phase": "🟡 Neutraal",
+      "price": 0.09263
+    },
+    "IRYS": {
+      "score": 50,
+      "technical_score": 49,
+      "change_1d": 6.08,
+      "change_3d": -24.58,
+      "change_7d": -23.21,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.009977
+    },
+    "HBAR": {
+      "score": 49,
+      "technical_score": 67,
+      "change_1d": 24.1,
+      "change_3d": 5.74,
+      "change_7d": 3.31,
+      "phase": "🟠 Mogelijk laat",
+      "price": 0.048608
+    },
+    "ZRC": {
+      "score": 49,
+      "technical_score": 58,
+      "change_1d": 6.28,
+      "change_3d": -11.77,
+      "change_7d": -10.32,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0006889
+    },
+    "OSMO": {
+      "score": 49,
+      "technical_score": 57,
+      "change_1d": 6.09,
+      "change_3d": -15.62,
+      "change_7d": -16.16,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.021218
+    },
+    "S": {
+      "score": 49,
+      "technical_score": 52,
+      "change_1d": 8.62,
+      "change_3d": -10.95,
+      "change_7d": -9.83,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.022481
+    },
+    "BEAM": {
+      "score": 49,
+      "technical_score": 52,
+      "change_1d": 2.03,
+      "change_3d": -9.55,
+      "change_7d": 1.75,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0028432
+    },
+    "ZKP": {
+      "score": 49,
+      "technical_score": 52,
+      "change_1d": 6.5,
+      "change_3d": -24.17,
+      "change_7d": -21.42,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.018566
+    },
+    "BRETT": {
+      "score": 49,
+      "technical_score": 52,
+      "change_1d": 8.29,
+      "change_3d": -17.48,
+      "change_7d": -9.35,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0024452
+    },
+    "POWR": {
+      "score": 49,
+      "technical_score": 52,
+      "change_1d": 4.74,
+      "change_3d": -11.35,
+      "change_7d": -11.05,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.031602
+    },
+    "XVG": {
       "score": 49,
       "technical_score": 47,
-      "change_1d": -19.28,
-      "change_3d": -27.04,
-      "change_7d": -25.46,
+      "change_1d": 10.31,
+      "change_3d": -8.98,
+      "change_7d": -5.92,
       "phase": "🟡 Neutraal",
-      "price": 0.16008
+      "price": 0.0012468
     },
-    "UNI": {
-      "score": 49,
-      "technical_score": 39,
-      "change_1d": -13.72,
-      "change_3d": -26.53,
-      "change_7d": -22.79,
+    "ARX": {
+      "score": 47,
+      "technical_score": 67,
+      "change_1d": 29.53,
+      "change_3d": -3.18,
+      "change_7d": 8.48,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.16047
+    },
+    "REQ": {
+      "score": 47,
+      "technical_score": 55,
+      "change_1d": -5.12,
+      "change_3d": -22.41,
+      "change_7d": -21.32,
       "phase": "🟡 Neutraal",
-      "price": 3.291
+      "price": 0.02948
     },
-    "BTC": {
-      "score": 49,
-      "technical_score": 36,
-      "change_1d": -16.0,
-      "change_3d": -28.75,
-      "change_7d": -27.97,
-      "phase": "🟡 Neutraal",
-      "price": 39240.0
-    },
-    "XRP": {
-      "score": 49,
-      "technical_score": 36,
-      "change_1d": -10.8,
-      "change_3d": -23.87,
-      "change_7d": -23.45,
-      "phase": "🟡 Neutraal",
-      "price": 0.65698
-    },
-    "ADA": {
-      "score": 49,
-      "technical_score": 36,
-      "change_1d": -14.65,
-      "change_3d": -20.61,
-      "change_7d": -18.83,
-      "phase": "🟡 Neutraal",
-      "price": 0.10802
-    },
-    "ALGO": {
-      "score": 48,
-      "technical_score": 81,
-      "change_1d": 27.11,
-      "change_3d": 49.83,
-      "change_7d": 56.49,
-      "phase": "🟠 Mogelijk laat",
-      "price": 0.113135
-    },
-    "XLM": {
-      "score": 48,
-      "technical_score": 37,
-      "change_1d": -5.21,
-      "change_3d": -14.32,
-      "change_7d": -13.6,
-      "phase": "🟡 Neutraal",
-      "price": 0.09698
-    },
-    "PROMPT": {
+    "DBR": {
       "score": 47,
       "technical_score": 50,
-      "change_1d": -14.22,
-      "change_3d": -23.99,
-      "change_7d": -26.91,
-      "phase": "🟡 Neutraal",
-      "price": 0.006221
+      "change_1d": 6.47,
+      "change_3d": -7.06,
+      "change_7d": -8.15,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.011532
     },
-    "TAO": {
+    "PEPE": {
       "score": 47,
-      "technical_score": 36,
-      "change_1d": -15.95,
-      "change_3d": -24.44,
-      "change_7d": -23.7,
-      "phase": "🟡 Neutraal",
-      "price": 127.78
+      "technical_score": 49,
+      "change_1d": 14.41,
+      "change_3d": -10.15,
+      "change_7d": -9.61,
+      "phase": "🟡 Lopend momentum",
+      "price": 2.8129e-06
     },
-    "FET": {
+    "BTC": {
       "score": 47,
-      "technical_score": 36,
-      "change_1d": -18.59,
-      "change_3d": -23.47,
-      "change_7d": -22.73,
+      "technical_score": 34,
+      "change_1d": -0.38,
+      "change_3d": -27.23,
+      "change_7d": -26.25,
       "phase": "🟡 Neutraal",
-      "price": 0.0848
+      "price": 39935.0
     },
-    "NES": {
+    "ETH": {
+      "score": 47,
+      "technical_score": 34,
+      "change_1d": -2.02,
+      "change_3d": -19.67,
+      "change_7d": -17.68,
+      "phase": "🟡 Neutraal",
+      "price": 1235.11
+    },
+    "XRP": {
+      "score": 47,
+      "technical_score": 34,
+      "change_1d": 4.06,
+      "change_3d": -20.83,
+      "change_7d": -20.46,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.68176
+    },
+    "FLOKI": {
       "score": 46,
       "technical_score": 49,
-      "change_1d": -5.0,
-      "change_3d": -35.77,
-      "change_7d": -21.31,
-      "phase": "🟡 Neutraal",
-      "price": 0.19143
+      "change_1d": 2.65,
+      "change_3d": -14.15,
+      "change_7d": -13.8,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.2569e-05
     },
-    "ZK": {
+    "DEEP": {
       "score": 46,
       "technical_score": 49,
-      "change_1d": -2.08,
-      "change_3d": -13.58,
-      "change_7d": -11.8,
-      "phase": "🟡 Neutraal",
-      "price": 0.004791
+      "change_1d": 3.31,
+      "change_3d": -19.71,
+      "change_7d": -17.64,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.008542
     },
-    "CLEAR": {
+    "GROVE": {
       "score": 46,
       "technical_score": 49,
-      "change_1d": -10.51,
-      "change_3d": -28.88,
-      "change_7d": null,
-      "phase": "🟡 Neutraal",
-      "price": 0.012614
+      "change_1d": 9.92,
+      "change_3d": -15.58,
+      "change_7d": -14.3,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.003902
     },
-    "LISTA": {
+    "ORCA": {
       "score": 46,
       "technical_score": 49,
-      "change_1d": -1.9,
-      "change_3d": -11.0,
-      "change_7d": -18.09,
-      "phase": "🟡 Neutraal",
-      "price": 0.071766
+      "change_1d": 2.05,
+      "change_3d": -16.7,
+      "change_7d": -11.69,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.97041
     },
-    "BNB": {
+    "PEAQ": {
       "score": 46,
-      "technical_score": 39,
-      "change_1d": -16.6,
-      "change_3d": -26.69,
-      "change_7d": -24.4,
-      "phase": "🟡 Neutraal",
-      "price": 381.53
+      "technical_score": 49,
+      "change_1d": 5.48,
+      "change_3d": -13.38,
+      "change_7d": -4.47,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.017884
     },
-    "WLFI": {
+    "CRO": {
       "score": 46,
-      "technical_score": 39,
-      "change_1d": -29.48,
-      "change_3d": -46.12,
-      "change_7d": -59.44,
-      "phase": "🟡 Neutraal",
-      "price": 0.00644
+      "technical_score": 49,
+      "change_1d": 0.23,
+      "change_3d": -13.43,
+      "change_7d": -16.25,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.029718
     },
-    "SEI": {
+    "MMT": {
       "score": 46,
-      "technical_score": 39,
-      "change_1d": -16.53,
-      "change_3d": -23.36,
-      "change_7d": -25.23,
+      "technical_score": 49,
+      "change_1d": 6.13,
+      "change_3d": -18.52,
+      "change_7d": -23.3,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.08937
+    },
+    "ZAMA": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": -0.52,
+      "change_3d": -11.56,
+      "change_7d": -10.97,
       "phase": "🟡 Neutraal",
-      "price": 0.025361
+      "price": 0.042182
+    },
+    "AZTEC": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": -0.5,
+      "change_3d": -23.92,
+      "change_7d": -20.79,
+      "phase": "🟡 Neutraal",
+      "price": 0.005818
+    },
+    "ENS": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 0.72,
+      "change_3d": -18.96,
+      "change_7d": -17.93,
+      "phase": "🟢 Vroeg momentum",
+      "price": 2.5059
+    },
+    "PLUME": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 5.14,
+      "change_3d": -17.36,
+      "change_7d": -14.44,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0078405
+    },
+    "SKL": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 3.45,
+      "change_3d": -15.4,
+      "change_7d": -17.07,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0020268
+    },
+    "GALA": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 1.22,
+      "change_3d": -17.16,
+      "change_7d": -18.36,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0010214
+    },
+    "YFI": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 4.43,
+      "change_3d": -16.41,
+      "change_7d": -14.55,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1211.4
+    },
+    "BIGTIME": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": -3.46,
+      "change_3d": 2.75,
+      "change_7d": -10.72,
+      "phase": "🟡 Neutraal",
+      "price": 0.004128
+    },
+    "ZEN": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 6.86,
+      "change_3d": -13.65,
+      "change_7d": -10.96,
+      "phase": "🟢 Vroeg momentum",
+      "price": 2.9558
+    },
+    "TRAC": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 9.19,
+      "change_3d": -18.08,
+      "change_7d": -20.5,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.18243
+    },
+    "TRB": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 1.07,
+      "change_3d": -16.86,
+      "change_7d": -14.48,
+      "phase": "🟢 Vroeg momentum",
+      "price": 10.088
+    },
+    "AIOZ": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 4.0,
+      "change_3d": -15.46,
+      "change_7d": -13.35,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.054516
+    },
+    "PEOPLE": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 0.25,
+      "change_3d": -25.05,
+      "change_7d": -19.75,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0034609
+    },
+    "WAL": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 6.22,
+      "change_3d": -14.61,
+      "change_7d": -11.46,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.017516
+    },
+    "FLR": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 5.3,
+      "change_3d": -21.76,
+      "change_7d": -24.41,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0034693
+    },
+    "SAND": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 3.76,
+      "change_3d": -19.0,
+      "change_7d": -17.07,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.02505
+    },
+    "SLP": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 0.66,
+      "change_3d": -18.08,
+      "change_7d": -14.73,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.000313
+    },
+    "NEIRO": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 4.1,
+      "change_3d": -24.38,
+      "change_7d": -16.84,
+      "phase": "🟢 Vroeg momentum",
+      "price": 3.4558e-05
+    },
+    "HUMA": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 5.26,
+      "change_3d": -19.43,
+      "change_7d": -18.71,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.004702
+    },
+    "METIS": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 4.83,
+      "change_3d": -14.8,
+      "change_7d": -14.03,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.644
+    },
+    "RE": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 4.28,
+      "change_3d": -18.88,
+      "change_7d": -17.35,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.14735
+    },
+    "IMX": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 3.76,
+      "change_3d": -16.17,
+      "change_7d": -14.85,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.06974
+    },
+    "KNTQ": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 2.76,
+      "change_3d": -17.44,
+      "change_7d": -1.77,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.18139
+    },
+    "EPIC": {
+      "score": 46,
+      "technical_score": 49,
+      "change_1d": 7.66,
+      "change_3d": -18.45,
+      "change_7d": -19.99,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.04467
+    },
+    "XLM": {
+      "score": 46,
+      "technical_score": 47,
+      "change_1d": 14.05,
+      "change_3d": -3.99,
+      "change_7d": -4.73,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.10736
+    },
+    "ALGO": {
+      "score": 45,
+      "technical_score": 78,
+      "change_1d": 32.54,
+      "change_3d": 61.74,
+      "change_7d": 67.69,
+      "phase": "🟠 Mogelijk laat",
+      "price": 0.118862
     },
     "ACT": {
       "score": 45,
       "technical_score": 68,
-      "change_1d": 18.96,
-      "change_3d": 34.67,
-      "change_7d": -1.42,
+      "change_1d": 16.28,
+      "change_3d": 33.8,
+      "change_7d": 3.47,
       "phase": "🟠 Mogelijk laat",
-      "price": 0.008335
+      "price": 0.008713
     },
-    "USDCV": {
-      "score": 45,
-      "technical_score": 59,
-      "change_1d": 0.15,
-      "change_3d": 0.86,
-      "change_7d": 1.36,
-      "phase": "🟡 Neutraal",
-      "price": 0.928
-    },
-    "ALIGN": {
+    "DGB": {
       "score": 45,
       "technical_score": 52,
-      "change_1d": -12.31,
-      "change_3d": -11.91,
-      "change_7d": -11.5,
-      "phase": "🟡 Neutraal",
-      "price": 0.002289
+      "change_1d": 5.94,
+      "change_3d": -9.39,
+      "change_7d": -4.14,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0021483
     },
-    "DYDX": {
+    "QUID": {
       "score": 45,
-      "technical_score": 47,
-      "change_1d": -20.07,
-      "change_3d": -30.84,
-      "change_7d": -25.0,
+      "technical_score": 52,
+      "change_1d": -0.4,
+      "change_3d": -15.77,
+      "change_7d": -16.79,
       "phase": "🟡 Neutraal",
-      "price": 0.0462
-    },
-    "ETC": {
-      "score": 45,
-      "technical_score": 43,
-      "change_1d": -18.88,
-      "change_3d": -25.69,
-      "change_7d": -27.24,
-      "phase": "🟡 Neutraal",
-      "price": 3.7952
-    },
-    "S": {
-      "score": 45,
-      "technical_score": 43,
-      "change_1d": -20.97,
-      "change_3d": -21.95,
-      "change_7d": -19.33,
-      "phase": "🟡 Neutraal",
-      "price": 0.02006
+      "price": 0.03
     },
     "KAITO": {
       "score": 45,
-      "technical_score": 43,
-      "change_1d": -23.3,
-      "change_3d": -33.9,
-      "change_7d": -24.77,
-      "phase": "🟡 Neutraal",
-      "price": 0.09881
+      "technical_score": 47,
+      "change_1d": 0.72,
+      "change_3d": -30.02,
+      "change_7d": -23.35,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.1024
     },
-    "SPK": {
+    "XTEN": {
       "score": 45,
-      "technical_score": 43,
-      "change_1d": -12.44,
-      "change_3d": -16.54,
-      "change_7d": -10.04,
+      "technical_score": 42,
+      "change_1d": -10.55,
+      "change_3d": -24.23,
+      "change_7d": null,
       "phase": "🟡 Neutraal",
-      "price": 0.010125
+      "price": 0.08945
     },
-    "SAFE": {
+    "FET": {
       "score": 45,
-      "technical_score": 43,
-      "change_1d": -23.61,
-      "change_3d": -29.67,
-      "change_7d": -27.55,
-      "phase": "🟡 Neutraal",
-      "price": 0.052533
+      "technical_score": 37,
+      "change_1d": 2.93,
+      "change_3d": -21.21,
+      "change_7d": -22.3,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.08771
     },
-    "PEPE": {
-      "score": 45,
-      "technical_score": 34,
-      "change_1d": -12.85,
-      "change_3d": -19.64,
-      "change_7d": -17.52,
-      "phase": "🟡 Neutraal",
-      "price": 2.5675e-06
-    },
-    "HBAR": {
+    "LINK": {
       "score": 45,
       "technical_score": 34,
-      "change_1d": -5.79,
-      "change_3d": -11.08,
-      "change_7d": -13.7,
-      "phase": "🟡 Neutraal",
-      "price": 0.041179
+      "change_1d": 1.14,
+      "change_3d": -17.75,
+      "change_7d": -17.93,
+      "phase": "🟢 Vroeg momentum",
+      "price": 6.7743
     },
-    "HFT": {
+    "DOGE": {
+      "score": 45,
+      "technical_score": 34,
+      "change_1d": 0.72,
+      "change_3d": -22.87,
+      "change_7d": -19.9,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.041363
+    },
+    "ONDO": {
+      "score": 45,
+      "technical_score": 34,
+      "change_1d": 3.02,
+      "change_3d": -20.17,
+      "change_7d": -22.6,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.20572
+    },
+    "QNT": {
+      "score": 45,
+      "technical_score": 34,
+      "change_1d": -0.07,
+      "change_3d": -22.01,
+      "change_7d": -19.75,
+      "phase": "🟡 Neutraal",
+      "price": 103.733
+    },
+    "USELESS": {
       "score": 44,
-      "technical_score": 51,
-      "change_1d": -12.48,
-      "change_3d": -20.15,
-      "change_7d": -29.86,
-      "phase": "🟡 Neutraal",
-      "price": 0.002302
+      "technical_score": 49,
+      "change_1d": 14.83,
+      "change_3d": -26.34,
+      "change_7d": 7.82,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.06798
     },
-    "MMT": {
+    "TRUMP": {
+      "score": 44,
+      "technical_score": 49,
+      "change_1d": 13.15,
+      "change_3d": -2.37,
+      "change_7d": -1.22,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.696
+    },
+    "PHA": {
       "score": 44,
       "technical_score": 41,
-      "change_1d": -16.56,
-      "change_3d": -20.2,
-      "change_7d": -31.24,
-      "phase": "🟡 Neutraal",
-      "price": 0.08744
+      "change_1d": 1.08,
+      "change_3d": -20.0,
+      "change_7d": -18.98,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.020926
     },
-    "WLD": {
+    "LTC": {
       "score": 44,
       "technical_score": 36,
-      "change_1d": -18.46,
-      "change_3d": -25.53,
-      "change_7d": -22.83,
+      "change_1d": -2.39,
+      "change_3d": -22.45,
+      "change_7d": -25.69,
       "phase": "🟡 Neutraal",
-      "price": 0.16654
-    },
-    "ENA": {
-      "score": 44,
-      "technical_score": 36,
-      "change_1d": -13.76,
-      "change_3d": -21.88,
-      "change_7d": -15.56,
-      "phase": "🟡 Neutraal",
-      "price": 0.07667
-    },
-    "AAVE": {
-      "score": 44,
-      "technical_score": 36,
-      "change_1d": -17.08,
-      "change_3d": -24.88,
-      "change_7d": -21.17,
-      "phase": "🟡 Neutraal",
-      "price": 66.83
+      "price": 29.88
     },
     "TRX": {
       "score": 44,
       "technical_score": 36,
-      "change_1d": -8.34,
-      "change_3d": -12.0,
-      "change_7d": -13.63,
+      "change_1d": -3.68,
+      "change_3d": -12.19,
+      "change_7d": -13.65,
       "phase": "🟡 Neutraal",
-      "price": 0.23657
+      "price": 0.23644
     },
-    "DOT": {
+    "WLFI": {
       "score": 44,
       "technical_score": 36,
-      "change_1d": -18.82,
-      "change_3d": -28.09,
-      "change_7d": -24.09,
+      "change_1d": -8.45,
+      "change_3d": -44.64,
+      "change_7d": -60.63,
       "phase": "🟡 Neutraal",
-      "price": 0.4427
+      "price": 0.00661
     },
-    "VET": {
+    "BCH": {
       "score": 44,
       "technical_score": 36,
-      "change_1d": -14.66,
-      "change_3d": -22.81,
-      "change_7d": -23.42,
+      "change_1d": -3.99,
+      "change_3d": -26.16,
+      "change_7d": -24.37,
       "phase": "🟡 Neutraal",
-      "price": 0.003292
+      "price": 146.95
     },
-    "FIL": {
+    "XPL": {
       "score": 44,
       "technical_score": 36,
-      "change_1d": -19.4,
-      "change_3d": -28.09,
-      "change_7d": -22.51,
+      "change_1d": -7.84,
+      "change_3d": -47.13,
+      "change_7d": -46.83,
       "phase": "🟡 Neutraal",
-      "price": 0.35267
-    },
-    "ZRO": {
-      "score": 44,
-      "technical_score": 36,
-      "change_1d": -20.67,
-      "change_3d": -38.57,
-      "change_7d": -37.7,
-      "phase": "🟡 Neutraal",
-      "price": 0.611
-    },
-    "SHIB": {
-      "score": 44,
-      "technical_score": 36,
-      "change_1d": -16.16,
-      "change_3d": -22.71,
-      "change_7d": -20.08,
-      "phase": "🟡 Neutraal",
-      "price": 2.614e-06
-    },
-    "ICP": {
-      "score": 44,
-      "technical_score": 36,
-      "change_1d": -16.46,
-      "change_3d": -26.15,
-      "change_7d": -23.17,
-      "phase": "🟡 Neutraal",
-      "price": 1.3436
+      "price": 0.022218
     },
     "COMP": {
       "score": 44,
       "technical_score": 36,
-      "change_1d": -31.39,
-      "change_3d": -34.92,
-      "change_7d": -33.19,
-      "phase": "🟡 Neutraal",
-      "price": 10.861
+      "change_1d": 8.64,
+      "change_3d": -37.76,
+      "change_7d": -36.37,
+      "phase": "🟢 Vroeg momentum",
+      "price": 10.396
     },
-    "MOODENG": {
-      "score": 44,
-      "technical_score": 36,
-      "change_1d": -15.52,
-      "change_3d": -24.73,
-      "change_7d": -21.47,
-      "phase": "🟡 Neutraal",
-      "price": 0.020552
-    },
-    "MAGIC": {
+    "PROMPT": {
       "score": 43,
       "technical_score": 45,
-      "change_1d": -7.24,
-      "change_3d": -15.97,
-      "change_7d": -10.92,
+      "change_1d": -4.04,
+      "change_3d": -23.09,
+      "change_7d": -25.46,
       "phase": "🟡 Neutraal",
-      "price": 0.054177
+      "price": 0.006148
     },
-    "XPL": {
-      "score": 43,
-      "technical_score": 35,
-      "change_1d": -45.3,
-      "change_3d": -45.67,
-      "change_7d": -43.6,
-      "phase": "🟡 Neutraal",
-      "price": 0.023104
-    },
-    "O": {
-      "score": 42,
-      "technical_score": 78,
-      "change_1d": 47.43,
-      "change_3d": 79.21,
-      "change_7d": -19.51,
-      "phase": "🟠 Mogelijk laat",
-      "price": 0.8559
-    },
-    "SOSO": {
+    "ENJ": {
       "score": 42,
       "technical_score": 49,
-      "change_1d": 3.65,
-      "change_3d": -10.41,
-      "change_7d": -21.83,
+      "change_1d": -0.98,
+      "change_3d": -17.86,
+      "change_7d": -17.69,
+      "phase": "🟡 Neutraal",
+      "price": 0.013773
+    },
+    "DIA": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 1.7,
+      "change_3d": -17.56,
+      "change_7d": -14.29,
       "phase": "🟢 Vroeg momentum",
-      "price": 0.23286
+      "price": 0.08771
     },
-    "MOVR": {
+    "AIXBT": {
       "score": 42,
-      "technical_score": 39,
-      "change_1d": -17.43,
-      "change_3d": -28.17,
-      "change_7d": -26.72,
+      "technical_score": 49,
+      "change_1d": -1.08,
+      "change_3d": -19.57,
+      "change_7d": -17.52,
       "phase": "🟡 Neutraal",
-      "price": 0.5485
+      "price": 0.00915
     },
-    "SENT": {
+    "CARV": {
       "score": 42,
-      "technical_score": 39,
-      "change_1d": -13.24,
-      "change_3d": -24.62,
-      "change_7d": -13.78,
-      "phase": "🟡 Neutraal",
-      "price": 0.018667
-    },
-    "PYTH": {
-      "score": 42,
-      "technical_score": 39,
-      "change_1d": -13.31,
-      "change_3d": -23.47,
-      "change_7d": -18.02,
-      "phase": "🟡 Neutraal",
-      "price": 0.034521
-    },
-    "SYN": {
-      "score": 42,
-      "technical_score": 39,
-      "change_1d": -30.23,
-      "change_3d": -39.44,
-      "change_7d": -40.23,
-      "phase": "🟡 Neutraal",
-      "price": 0.058792
-    },
-    "USELESS": {
-      "score": 42,
-      "technical_score": 34,
-      "change_1d": -11.23,
-      "change_3d": -27.31,
-      "change_7d": -0.74,
-      "phase": "🟡 Neutraal",
-      "price": 0.064365
-    },
-    "VVV": {
-      "score": 42,
-      "technical_score": 34,
-      "change_1d": 0.64,
-      "change_3d": -10.99,
-      "change_7d": -15.1,
+      "technical_score": 49,
+      "change_1d": 3.4,
+      "change_3d": -18.64,
+      "change_7d": -12.64,
       "phase": "🟢 Vroeg momentum",
-      "price": 20.6213
+      "price": 0.01748
     },
-    "PORTAL": {
+    "ILV": {
       "score": 42,
-      "technical_score": 34,
-      "change_1d": -15.26,
-      "change_3d": -25.99,
-      "change_7d": -37.21,
-      "phase": "🟡 Neutraal",
-      "price": 0.008488
+      "technical_score": 49,
+      "change_1d": 0.23,
+      "change_3d": -14.18,
+      "change_7d": -15.4,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.6981
     },
-    "STRAX": {
-      "score": 41,
-      "technical_score": 47,
-      "change_1d": -18.83,
-      "change_3d": -29.94,
-      "change_7d": -31.57,
+    "LUNA2": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 4.11,
+      "change_3d": -15.21,
+      "change_7d": -12.51,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.024014
+    },
+    "ALIGN": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 10.7,
+      "change_3d": -8.4,
+      "change_7d": -7.66,
       "phase": "🟡 Neutraal",
-      "price": 0.004648
+      "price": 0.0024
+    },
+    "DATAIP": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 4.37,
+      "change_3d": -29.5,
+      "change_7d": -32.01,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0478
+    },
+    "MANA": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 3.52,
+      "change_3d": -13.9,
+      "change_7d": -13.13,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.043685
+    },
+    "LRC": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 6.33,
+      "change_3d": -12.61,
+      "change_7d": -8.74,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.005099
+    },
+    "PUFFER": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 6.42,
+      "change_3d": -27.21,
+      "change_7d": -23.47,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.01234
+    },
+    "MET": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 3.04,
+      "change_3d": -20.64,
+      "change_7d": -19.14,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.12698
     },
     "GNS": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 9.17,
+      "change_3d": -14.42,
+      "change_7d": -5.47,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.21835
+    },
+    "EDGE": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 2.33,
+      "change_3d": -14.35,
+      "change_7d": -14.9,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.056971
+    },
+    "UP": {
+      "score": 42,
+      "technical_score": 49,
+      "change_1d": 3.03,
+      "change_3d": -21.68,
+      "change_7d": -23.86,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.027325
+    },
+    "PUMP": {
+      "score": 42,
+      "technical_score": 34,
+      "change_1d": 2.77,
+      "change_3d": -22.91,
+      "change_7d": -12.73,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0020314
+    },
+    "BNB": {
+      "score": 42,
+      "technical_score": 34,
+      "change_1d": 1.84,
+      "change_3d": -23.7,
+      "change_7d": -21.41,
+      "phase": "🟢 Vroeg momentum",
+      "price": 396.33
+    },
+    "INJ": {
+      "score": 42,
+      "technical_score": 34,
+      "change_1d": -1.38,
+      "change_3d": -20.7,
+      "change_7d": -22.41,
+      "phase": "🟡 Neutraal",
+      "price": 4.4604
+    },
+    "RENDER": {
+      "score": 42,
+      "technical_score": 34,
+      "change_1d": 0.24,
+      "change_3d": -19.93,
+      "change_7d": -21.99,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.9376
+    },
+    "DOT": {
+      "score": 42,
+      "technical_score": 34,
+      "change_1d": 3.5,
+      "change_3d": -23.76,
+      "change_7d": -19.91,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.4672
+    },
+    "ENSO": {
       "score": 41,
       "technical_score": 47,
-      "change_1d": -15.04,
-      "change_3d": -19.98,
-      "change_7d": -13.29,
+      "change_1d": -7.57,
+      "change_3d": -23.62,
+      "change_7d": -19.51,
       "phase": "🟡 Neutraal",
-      "price": 0.20155
+      "price": 0.2587
     },
-    "GALA": {
+    "MOVE": {
       "score": 41,
-      "technical_score": 43,
-      "change_1d": -21.38,
-      "change_3d": -24.55,
-      "change_7d": -23.73,
+      "technical_score": 47,
+      "change_1d": -4.64,
+      "change_3d": -21.47,
+      "change_7d": -28.22,
       "phase": "🟡 Neutraal",
-      "price": 0.0009522
+      "price": 0.003226
     },
-    "CVX": {
+    "THQ": {
       "score": 41,
-      "technical_score": 43,
-      "change_1d": -17.34,
-      "change_3d": -28.61,
-      "change_7d": -27.37,
+      "technical_score": 47,
+      "change_1d": -5.75,
+      "change_3d": -35.69,
+      "change_7d": -45.63,
       "phase": "🟡 Neutraal",
-      "price": 0.7296
+      "price": 0.00362
     },
-    "IMX": {
-      "score": 41,
-      "technical_score": 43,
-      "change_1d": -15.53,
-      "change_3d": -22.47,
-      "change_7d": -20.91,
+    "INIT": {
+      "score": 40,
+      "technical_score": 55,
+      "change_1d": -3.66,
+      "change_3d": -7.38,
+      "change_7d": 47.08,
       "phase": "🟡 Neutraal",
-      "price": 0.06502
+      "price": 0.083017
+    },
+    "ASTER": {
+      "score": 40,
+      "technical_score": 49,
+      "change_1d": 14.46,
+      "change_3d": -17.44,
+      "change_7d": -19.75,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.35953
+    },
+    "MIOTA": {
+      "score": 40,
+      "technical_score": 49,
+      "change_1d": 14.49,
+      "change_3d": -8.38,
+      "change_7d": -12.29,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.025676
+    },
+    "BIRB": {
+      "score": 40,
+      "technical_score": 49,
+      "change_1d": 15.2,
+      "change_3d": -8.51,
+      "change_7d": 0.43,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.04688
     },
     "LINEA": {
-      "score": 41,
-      "technical_score": 43,
-      "change_1d": -15.21,
-      "change_3d": -24.0,
-      "change_7d": -14.58,
-      "phase": "🟡 Neutraal",
-      "price": 0.0012476
+      "score": 40,
+      "technical_score": 49,
+      "change_1d": 15.65,
+      "change_3d": -9.56,
+      "change_7d": -0.47,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.0014631
     },
-    "TLM": {
-      "score": 41,
-      "technical_score": 43,
-      "change_1d": -21.75,
-      "change_3d": -26.43,
-      "change_7d": -24.34,
-      "phase": "🟡 Neutraal",
-      "price": 0.0006278
-    },
-    "BLUR": {
-      "score": 41,
-      "technical_score": 43,
-      "change_1d": -15.58,
-      "change_3d": -21.05,
-      "change_7d": -45.29,
-      "phase": "🟡 Neutraal",
-      "price": 0.00284
-    },
-    "BABY": {
-      "score": 41,
-      "technical_score": 42,
-      "change_1d": -22.41,
-      "change_3d": -34.28,
-      "change_7d": -39.5,
-      "phase": "🟡 Neutraal",
-      "price": 0.00525
-    },
-    "SQD": {
-      "score": 41,
-      "technical_score": 37,
-      "change_1d": -12.7,
-      "change_3d": -19.84,
-      "change_7d": -15.89,
-      "phase": "🟡 Neutraal",
-      "price": 0.009811
-    },
-    "SYRUP": {
-      "score": 41,
-      "technical_score": 37,
-      "change_1d": -14.59,
-      "change_3d": -26.17,
-      "change_7d": -13.13,
-      "phase": "🟡 Neutraal",
-      "price": 0.05195
-    },
-    "KITE": {
-      "score": 41,
-      "technical_score": 37,
-      "change_1d": -8.84,
-      "change_3d": -11.78,
-      "change_7d": -29.04,
-      "phase": "🟡 Neutraal",
-      "price": 0.08911
-    },
-    "YB": {
-      "score": 41,
-      "technical_score": 37,
-      "change_1d": -10.29,
-      "change_3d": -10.81,
-      "change_7d": 2.48,
-      "phase": "🟡 Neutraal",
-      "price": 0.05859
-    },
-    "FARTCOIN": {
-      "score": 41,
-      "technical_score": 32,
-      "change_1d": -33.56,
-      "change_3d": -41.15,
-      "change_7d": -34.21,
-      "phase": "🟡 Neutraal",
-      "price": 0.04615
-    },
-    "ETH": {
-      "score": 41,
-      "technical_score": 26,
-      "change_1d": -16.87,
-      "change_3d": -22.7,
-      "change_7d": -21.17,
-      "phase": "🟡 Neutraal",
-      "price": 1191.89
-    },
-    "HYPE": {
-      "score": 41,
-      "technical_score": 26,
-      "change_1d": -8.58,
-      "change_3d": -14.22,
-      "change_7d": -8.27,
-      "phase": "🟡 Neutraal",
-      "price": 52.438
-    },
-    "SUI": {
-      "score": 41,
-      "technical_score": 26,
-      "change_1d": -14.38,
-      "change_3d": -20.94,
-      "change_7d": -18.76,
-      "phase": "🟡 Neutraal",
-      "price": 0.48876
-    },
-    "NEAR": {
-      "score": 41,
-      "technical_score": 26,
-      "change_1d": -20.02,
-      "change_3d": -17.18,
-      "change_7d": -11.8,
-      "phase": "🟡 Neutraal",
-      "price": 2.3751
-    },
-    "MLN": {
+    "TNSR": {
       "score": 40,
       "technical_score": 41,
-      "change_1d": -18.09,
-      "change_3d": -12.43,
-      "change_7d": -14.17,
+      "change_1d": -3.25,
+      "change_3d": -24.16,
+      "change_7d": -21.24,
       "phase": "🟡 Neutraal",
-      "price": 0.822
+      "price": 0.012932
     },
-    "MEGA": {
+    "PIXEL": {
       "score": 40,
       "technical_score": 41,
-      "change_1d": -5.43,
-      "change_3d": -8.73,
-      "change_7d": -4.51,
-      "phase": "🟡 Neutraal",
-      "price": 0.0326
+      "change_1d": 2.41,
+      "change_3d": -26.91,
+      "change_7d": -20.48,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0020421
     },
-    "BILL": {
+    "XDP": {
       "score": 40,
-      "technical_score": 36,
-      "change_1d": -17.04,
-      "change_3d": -30.13,
-      "change_7d": -13.38,
+      "technical_score": 41,
+      "change_1d": -5.18,
+      "change_3d": -14.34,
+      "change_7d": -11.36,
       "phase": "🟡 Neutraal",
-      "price": 0.003042
+      "price": 0.01003
     },
-    "TIA": {
+    "API3": {
       "score": 40,
-      "technical_score": 36,
-      "change_1d": -21.97,
-      "change_3d": -32.89,
-      "change_7d": -29.91,
+      "technical_score": 41,
+      "change_1d": -1.91,
+      "change_3d": -21.02,
+      "change_7d": -19.95,
       "phase": "🟡 Neutraal",
-      "price": 0.2071
+      "price": 0.12708
     },
     "GRASS": {
       "score": 40,
       "technical_score": 36,
-      "change_1d": -14.77,
-      "change_3d": -32.7,
-      "change_7d": -27.99,
-      "phase": "🟡 Neutraal",
-      "price": 0.23156
+      "change_1d": 3.5,
+      "change_3d": -32.94,
+      "change_7d": -29.31,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.22547
     },
-    "CHILLGUY": {
+    "ZRO": {
       "score": 40,
       "technical_score": 36,
-      "change_1d": -23.31,
-      "change_3d": -27.16,
-      "change_7d": -22.72,
+      "change_1d": -1.69,
+      "change_3d": -35.45,
+      "change_7d": -36.3,
       "phase": "🟡 Neutraal",
-      "price": 0.0052868
-    },
-    "PENGU": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -15.27,
-      "change_3d": -28.44,
-      "change_7d": -23.93,
-      "phase": "🟡 Neutraal",
-      "price": 0.0029659
-    },
-    "CRV": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -17.97,
-      "change_3d": -29.66,
-      "change_7d": -27.11,
-      "phase": "🟡 Neutraal",
-      "price": 0.11347
-    },
-    "SKY": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -11.12,
-      "change_3d": -19.6,
-      "change_7d": -16.3,
-      "phase": "🟡 Neutraal",
-      "price": 0.037768
-    },
-    "CFG": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -13.3,
-      "change_3d": -25.63,
-      "change_7d": -33.99,
-      "phase": "🟡 Neutraal",
-      "price": 0.034516
+      "price": 0.6224
     },
     "HEI": {
       "score": 40,
       "technical_score": 36,
-      "change_1d": -26.43,
-      "change_3d": -36.56,
-      "change_7d": -36.47,
+      "change_1d": -2.18,
+      "change_3d": -34.72,
+      "change_7d": -39.65,
       "phase": "🟡 Neutraal",
-      "price": 0.046668
+      "price": 0.047394
     },
-    "STO": {
+    "MORPHO": {
       "score": 40,
       "technical_score": 36,
-      "change_1d": -22.63,
-      "change_3d": -35.11,
-      "change_7d": -29.37,
+      "change_1d": -11.57,
+      "change_3d": -18.23,
+      "change_7d": -19.15,
       "phase": "🟡 Neutraal",
-      "price": 0.013486
+      "price": 1.17082
     },
-    "LSK": {
+    "SYN": {
       "score": 40,
       "technical_score": 36,
-      "change_1d": -17.17,
-      "change_3d": -24.4,
-      "change_7d": -27.21,
+      "change_1d": -3.82,
+      "change_3d": -37.26,
+      "change_7d": -38.04,
       "phase": "🟡 Neutraal",
-      "price": 0.09207
+      "price": 0.059415
     },
-    "KAIA": {
+    "THE": {
       "score": 40,
       "technical_score": 36,
-      "change_1d": -11.89,
-      "change_3d": -19.07,
-      "change_7d": -17.82,
+      "change_1d": -6.73,
+      "change_3d": -30.67,
+      "change_7d": -42.67,
       "phase": "🟡 Neutraal",
-      "price": 0.020892
+      "price": 0.01607
     },
-    "MIOTA": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -16.19,
-      "change_3d": -19.7,
-      "change_7d": -22.37,
+    "PROM": {
+      "score": 39,
+      "technical_score": 47,
+      "change_1d": 14.54,
+      "change_3d": -5.64,
+      "change_7d": -9.4,
+      "phase": "🟡 Lopend momentum",
+      "price": 3.7375
+    },
+    "XTZ": {
+      "score": 39,
+      "technical_score": 45,
+      "change_1d": -0.82,
+      "change_3d": -18.29,
+      "change_7d": -16.14,
       "phase": "🟡 Neutraal",
-      "price": 0.022717
+      "price": 0.16958
     },
-    "JASMY": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -16.82,
-      "change_3d": -22.0,
-      "change_7d": -21.8,
+    "HFT": {
+      "score": 39,
+      "technical_score": 45,
+      "change_1d": 1.94,
+      "change_3d": -24.56,
+      "change_7d": -23.31,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.00231
+    },
+    "STRAX": {
+      "score": 38,
+      "technical_score": 44,
+      "change_1d": -0.6,
+      "change_3d": -29.6,
+      "change_7d": -31.77,
       "phase": "🟡 Neutraal",
-      "price": 0.0022285
+      "price": 0.004634
     },
-    "ETHFI": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -13.33,
+    "OGN": {
+      "score": 38,
+      "technical_score": 44,
+      "change_1d": -13.46,
+      "change_3d": -21.57,
+      "change_7d": -19.88,
+      "phase": "🟡 Neutraal",
+      "price": 0.013324
+    },
+    "AUDIO": {
+      "score": 38,
+      "technical_score": 44,
+      "change_1d": -2.39,
+      "change_3d": -22.61,
+      "change_7d": -24.08,
+      "phase": "🟡 Neutraal",
+      "price": 0.00722
+    },
+    "KNC": {
+      "score": 38,
+      "technical_score": 44,
+      "change_1d": -8.11,
+      "change_3d": -19.15,
+      "change_7d": -18.17,
+      "phase": "🟡 Neutraal",
+      "price": 0.06851
+    },
+    "CVX": {
+      "score": 38,
+      "technical_score": 39,
+      "change_1d": -4.67,
+      "change_3d": -28.57,
+      "change_7d": -28.02,
+      "phase": "🟡 Neutraal",
+      "price": 0.7312
+    },
+    "LISTA": {
+      "score": 38,
+      "technical_score": 39,
+      "change_1d": 7.76,
+      "change_3d": -8.62,
+      "change_7d": -23.57,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.072104
+    },
+    "SXT": {
+      "score": 38,
+      "technical_score": 39,
+      "change_1d": -1.46,
+      "change_3d": -22.86,
+      "change_7d": -11.98,
+      "phase": "🟡 Neutraal",
+      "price": 0.00649
+    },
+    "SOON": {
+      "score": 38,
+      "technical_score": 39,
+      "change_1d": 2.86,
+      "change_3d": -18.67,
+      "change_7d": -10.83,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.19577
+    },
+    "ACU": {
+      "score": 38,
+      "technical_score": 39,
+      "change_1d": -4.84,
+      "change_3d": -25.98,
+      "change_7d": -17.85,
+      "phase": "🟡 Neutraal",
+      "price": 0.07591
+    },
+    "DODO": {
+      "score": 38,
+      "technical_score": 39,
+      "change_1d": -7.79,
+      "change_3d": -13.89,
+      "change_7d": -19.2,
+      "phase": "🟡 Neutraal",
+      "price": 0.030744
+    },
+    "PNUT": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": -1.1,
+      "change_3d": -26.73,
+      "change_7d": -16.03,
+      "phase": "🟡 Neutraal",
+      "price": 0.020046
+    },
+    "FIL": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 3.56,
+      "change_3d": -23.37,
+      "change_7d": -20.58,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.3675
+    },
+    "PORTAL": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 9.27,
+      "change_3d": -26.34,
+      "change_7d": -38.86,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.008536
+    },
+    "SYRUP": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 2.41,
+      "change_3d": -22.62,
+      "change_7d": -11.97,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0536
+    },
+    "TAIKO": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 2.25,
+      "change_3d": -24.31,
+      "change_7d": -27.72,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0387
+    },
+    "MOVR": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": -0.45,
+      "change_3d": -24.33,
+      "change_7d": -21.89,
+      "phase": "🟡 Neutraal",
+      "price": 0.5702
+    },
+    "CHILLGUY": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 1.99,
       "change_3d": -24.22,
-      "change_7d": -15.97,
-      "phase": "🟡 Neutraal",
-      "price": 0.32934
-    },
-    "C": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -15.07,
-      "change_3d": -28.89,
-      "change_7d": -28.3,
-      "phase": "🟡 Neutraal",
-      "price": 0.0397
-    },
-    "TOSHI": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -15.04,
-      "change_3d": -23.82,
-      "change_7d": -22.08,
-      "phase": "🟡 Neutraal",
-      "price": 5.465e-05
-    },
-    "BONK": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -16.76,
-      "change_3d": -24.01,
-      "change_7d": -19.18,
-      "phase": "🟡 Neutraal",
-      "price": 1.525e-06
-    },
-    "MAVIA": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -21.14,
-      "change_3d": -28.9,
-      "change_7d": -25.25,
-      "phase": "🟡 Neutraal",
-      "price": 0.014125
-    },
-    "RECALL": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -17.87,
-      "change_3d": -26.88,
-      "change_7d": -21.27,
-      "phase": "🟡 Neutraal",
-      "price": 0.014727
-    },
-    "TOWNS": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -27.05,
-      "change_3d": -37.16,
-      "change_7d": -34.15,
-      "phase": "🟡 Neutraal",
-      "price": 0.0005196
-    },
-    "XDC": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -10.76,
-      "change_3d": -10.15,
-      "change_7d": -8.91,
-      "phase": "🟡 Neutraal",
-      "price": 0.021323
-    },
-    "KAT": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -25.13,
-      "change_3d": -32.39,
-      "change_7d": -32.24,
-      "phase": "🟡 Neutraal",
-      "price": 0.001814
-    },
-    "ATOM": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -12.95,
-      "change_3d": -20.61,
-      "change_7d": -20.31,
-      "phase": "🟡 Neutraal",
-      "price": 0.8665
-    },
-    "XVG": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -18.94,
-      "change_3d": -22.9,
-      "change_7d": -18.31,
-      "phase": "🟡 Neutraal",
-      "price": 0.0010736
-    },
-    "W": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -18.1,
-      "change_3d": -26.54,
-      "change_7d": -23.76,
-      "phase": "🟡 Neutraal",
-      "price": 0.006071
-    },
-    "IRYS": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -20.9,
-      "change_3d": -30.4,
-      "change_7d": -31.64,
-      "phase": "🟡 Neutraal",
-      "price": 0.009182
-    },
-    "ATH": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -25.28,
-      "change_3d": -32.4,
-      "change_7d": -30.6,
-      "phase": "🟡 Neutraal",
-      "price": 0.0022202
-    },
-    "HOT": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -10.29,
-      "change_3d": -20.46,
-      "change_7d": -16.2,
-      "phase": "🟡 Neutraal",
-      "price": 0.00023863
-    },
-    "DOS": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -22.34,
-      "change_3d": -36.08,
-      "change_7d": -37.4,
-      "phase": "🟡 Neutraal",
-      "price": 0.04144
-    },
-    "ARX": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -14.33,
-      "change_3d": -24.69,
-      "change_7d": -17.1,
-      "phase": "🟡 Neutraal",
-      "price": 0.12588
-    },
-    "BEL": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -23.77,
-      "change_3d": -22.09,
-      "change_7d": -20.13,
-      "phase": "🟡 Neutraal",
-      "price": 0.058727
-    },
-    "STX": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -18.93,
-      "change_3d": -31.84,
-      "change_7d": -31.54,
-      "phase": "🟡 Neutraal",
-      "price": 0.1655
-    },
-    "GRT": {
-      "score": 40,
-      "technical_score": 36,
-      "change_1d": -9.39,
-      "change_3d": -18.55,
-      "change_7d": -17.56,
-      "phase": "🟡 Neutraal",
-      "price": 0.012176
-    },
-    "STRK": {
-      "score": 39,
-      "technical_score": 74,
-      "change_1d": 40.41,
-      "change_3d": 78.58,
-      "change_7d": 55.04,
-      "phase": "🟠 Mogelijk laat",
-      "price": 0.042427
-    },
-    "FUEL": {
-      "score": 39,
-      "technical_score": 45,
-      "change_1d": -0.58,
-      "change_3d": -9.82,
-      "change_7d": -8.52,
-      "phase": "🟡 Neutraal",
-      "price": 0.0005135
-    },
-    "VERONA": {
-      "score": 39,
-      "technical_score": 45,
-      "change_1d": -6.38,
-      "change_3d": -10.56,
-      "change_7d": -8.15,
-      "phase": "🟡 Neutraal",
-      "price": 0.07176
-    },
-    "LINK": {
-      "score": 39,
-      "technical_score": 26,
-      "change_1d": -16.17,
-      "change_3d": -21.99,
-      "change_7d": -22.68,
-      "phase": "🟡 Neutraal",
-      "price": 6.4339
-    },
-    "ONDO": {
-      "score": 39,
-      "technical_score": 26,
-      "change_1d": -16.65,
-      "change_3d": -25.38,
-      "change_7d": -24.39,
-      "phase": "🟡 Neutraal",
-      "price": 0.19366
-    },
-    "AVAX": {
-      "score": 39,
-      "technical_score": 26,
-      "change_1d": -13.95,
-      "change_3d": -20.71,
       "change_7d": -19.39,
-      "phase": "🟡 Neutraal",
-      "price": 4.7546
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0054691
     },
-    "QNT": {
-      "score": 39,
-      "technical_score": 26,
-      "change_1d": -16.63,
-      "change_3d": -26.88,
-      "change_7d": -22.58,
-      "phase": "🟡 Neutraal",
-      "price": 99.868
-    },
-    "PUMP": {
-      "score": 39,
-      "technical_score": 26,
-      "change_1d": -18.76,
-      "change_3d": -28.61,
-      "change_7d": -17.37,
-      "phase": "🟡 Neutraal",
-      "price": 0.001921
-    },
-    "LUMIA": {
+    "LPT": {
       "score": 38,
-      "technical_score": 39,
-      "change_1d": -31.34,
-      "change_3d": -36.03,
-      "change_7d": -35.04,
-      "phase": "🟡 Neutraal",
-      "price": 0.035492
+      "technical_score": 34,
+      "change_1d": 2.71,
+      "change_3d": -20.63,
+      "change_7d": -18.95,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.7688
     },
-    "XDP": {
+    "CRV": {
       "score": 38,
-      "technical_score": 39,
-      "change_1d": -7.0,
-      "change_3d": -15.13,
-      "change_7d": -12.42,
-      "phase": "🟡 Neutraal",
-      "price": 0.009912
+      "technical_score": 34,
+      "change_1d": 1.08,
+      "change_3d": -25.31,
+      "change_7d": -24.58,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.11836
     },
-    "AXL": {
+    "RAY": {
       "score": 38,
-      "technical_score": 39,
-      "change_1d": -18.99,
-      "change_3d": -34.35,
-      "change_7d": -32.48,
-      "phase": "🟡 Neutraal",
-      "price": 0.019036
+      "technical_score": 34,
+      "change_1d": 1.8,
+      "change_3d": -19.17,
+      "change_7d": -15.61,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.98393
     },
-    "ANIME": {
+    "VIRTUAL": {
       "score": 38,
-      "technical_score": 39,
-      "change_1d": -13.23,
-      "change_3d": -23.26,
-      "change_7d": -18.62,
+      "technical_score": 34,
+      "change_1d": -1.37,
+      "change_3d": -27.3,
+      "change_7d": -26.36,
       "phase": "🟡 Neutraal",
-      "price": 0.0015879
+      "price": 0.23985
     },
-    "MIRA": {
+    "MON": {
       "score": 38,
-      "technical_score": 39,
-      "change_1d": -21.0,
-      "change_3d": -31.08,
-      "change_7d": -27.28,
-      "phase": "🟡 Neutraal",
-      "price": 0.01974
+      "technical_score": 34,
+      "change_1d": 1.0,
+      "change_3d": -19.43,
+      "change_7d": -20.5,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.006878
     },
-    "CARV": {
+    "PENGU": {
       "score": 38,
-      "technical_score": 39,
-      "change_1d": -18.8,
-      "change_3d": -24.47,
-      "change_7d": -18.98,
-      "phase": "🟡 Neutraal",
-      "price": 0.016569
+      "technical_score": 34,
+      "change_1d": 5.0,
+      "change_3d": -24.05,
+      "change_7d": -19.91,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0031252
     },
-    "CHR": {
+    "RLC": {
       "score": 38,
-      "technical_score": 39,
-      "change_1d": -20.51,
-      "change_3d": -29.45,
-      "change_7d": -25.68,
+      "technical_score": 34,
+      "change_1d": -1.04,
+      "change_3d": -18.37,
+      "change_7d": -15.58,
       "phase": "🟡 Neutraal",
-      "price": 0.008707
+      "price": 0.22535
     },
     "KMNO": {
       "score": 38,
       "technical_score": 34,
-      "change_1d": -7.38,
-      "change_3d": -14.38,
-      "change_7d": -14.49,
-      "phase": "🟡 Neutraal",
-      "price": 0.017968
-    },
-    "EUL": {
-      "score": 38,
-      "technical_score": 34,
-      "change_1d": 1.65,
-      "change_3d": -23.66,
-      "change_7d": 11.27,
+      "change_1d": 2.42,
+      "change_3d": -12.44,
+      "change_7d": -13.29,
       "phase": "🟢 Vroeg momentum",
-      "price": 0.70996
+      "price": 0.018084
     },
-    "GRAM": {
+    "TIA": {
       "score": 38,
       "technical_score": 34,
-      "change_1d": -10.57,
-      "change_3d": -22.94,
-      "change_7d": -23.35,
-      "phase": "🟡 Neutraal",
-      "price": 0.6741
+      "change_1d": 7.48,
+      "change_3d": -27.69,
+      "change_7d": -26.83,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.21921
     },
-    "ZEUS": {
+    "VTHO": {
       "score": 38,
       "technical_score": 34,
-      "change_1d": -1.05,
-      "change_3d": -26.08,
-      "change_7d": -4.66,
+      "change_1d": -2.0,
+      "change_3d": -20.78,
+      "change_7d": -20.12,
       "phase": "🟡 Neutraal",
-      "price": 0.0036819
+      "price": 0.0002978
     },
-    "XTEN": {
+    "POL": {
       "score": 38,
       "technical_score": 34,
-      "change_1d": -27.63,
-      "change_3d": -25.35,
-      "change_7d": null,
+      "change_1d": -4.22,
+      "change_3d": -20.91,
+      "change_7d": -21.54,
       "phase": "🟡 Neutraal",
-      "price": 0.0865
+      "price": 0.054337
     },
-    "BIRB": {
+    "LIGHTER": {
       "score": 38,
       "technical_score": 34,
-      "change_1d": -9.15,
-      "change_3d": -12.25,
-      "change_7d": -8.54,
-      "phase": "🟡 Neutraal",
-      "price": 0.04358
+      "change_1d": 0.75,
+      "change_3d": -21.63,
+      "change_7d": -16.55,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.9422
     },
-    "PEAQ": {
+    "COTI": {
       "score": 38,
       "technical_score": 34,
-      "change_1d": -6.94,
-      "change_3d": -19.24,
-      "change_7d": -6.76,
+      "change_1d": -3.48,
+      "change_3d": -24.47,
+      "change_7d": -26.81,
       "phase": "🟡 Neutraal",
-      "price": 0.016977
+      "price": 0.005403
+    },
+    "RECALL": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 2.36,
+      "change_3d": -25.36,
+      "change_7d": -20.63,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.015164
+    },
+    "TREE": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 0.76,
+      "change_3d": -25.28,
+      "change_7d": -30.09,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.01771
+    },
+    "ETHFI": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 2.49,
+      "change_3d": -19.18,
+      "change_7d": -9.92,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.34544
+    },
+    "TOSHI": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": -3.22,
+      "change_3d": -21.01,
+      "change_7d": -19.72,
+      "phase": "🟡 Neutraal",
+      "price": 5.591e-05
+    },
+    "ZBT": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": -2.06,
+      "change_3d": -18.93,
+      "change_7d": -11.82,
+      "phase": "🟡 Neutraal",
+      "price": 0.039756
+    },
+    "TRUST": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 1.42,
+      "change_3d": -31.29,
+      "change_7d": -17.55,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.035368
+    },
+    "LUNA": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 1.59,
+      "change_3d": -14.02,
+      "change_7d": -18.14,
+      "phase": "🟢 Vroeg momentum",
+      "price": 3.3484e-05
+    },
+    "C": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 1.22,
+      "change_3d": -28.0,
+      "change_7d": -27.16,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.03944
+    },
+    "STO": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": 0.38,
+      "change_3d": -32.38,
+      "change_7d": -26.19,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.013897
+    },
+    "PENDLE": {
+      "score": 38,
+      "technical_score": 34,
+      "change_1d": -2.32,
+      "change_3d": -22.21,
+      "change_7d": -19.85,
+      "phase": "🟡 Neutraal",
+      "price": 0.8482
     },
     "BOB": {
       "score": 38,
       "technical_score": 34,
-      "change_1d": -10.33,
-      "change_3d": -14.84,
-      "change_7d": -22.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.0012739
+      "change_1d": 7.05,
+      "change_3d": -13.27,
+      "change_7d": -15.22,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0012909
     },
-    "CVC": {
+    "STRK": {
+      "score": 37,
+      "technical_score": 67,
+      "change_1d": 88.33,
+      "change_3d": 160.6,
+      "change_7d": 114.0,
+      "phase": "🟠 Mogelijk laat",
+      "price": 0.059855
+    },
+    "BANANA": {
       "score": 37,
       "technical_score": 43,
-      "change_1d": -14.53,
-      "change_3d": -24.76,
-      "change_7d": -27.84,
+      "change_1d": -5.72,
+      "change_3d": -20.37,
+      "change_7d": -14.04,
       "phase": "🟡 Neutraal",
-      "price": 0.010696
+      "price": 1.9658
     },
-    "WELL": {
+    "RPL": {
       "score": 37,
       "technical_score": 43,
-      "change_1d": -22.74,
-      "change_3d": -29.95,
-      "change_7d": -29.57,
+      "change_1d": -3.82,
+      "change_3d": -21.06,
+      "change_7d": -18.73,
       "phase": "🟡 Neutraal",
-      "price": 0.0007535
+      "price": 0.9067
     },
-    "ZRC": {
-      "score": 37,
-      "technical_score": 43,
-      "change_1d": -8.42,
-      "change_3d": -18.57,
-      "change_7d": -16.24,
-      "phase": "🟡 Neutraal",
-      "price": 0.0006427
-    },
-    "GTC": {
-      "score": 37,
-      "technical_score": 43,
-      "change_1d": -13.89,
-      "change_3d": -24.96,
-      "change_7d": -19.32,
-      "phase": "🟡 Neutraal",
-      "price": 0.086002
-    },
-    "EUROP": {
+    "FUEL": {
       "score": 37,
       "technical_score": 42,
-      "change_1d": 0.0,
-      "change_3d": 0.0,
-      "change_7d": -0.18,
+      "change_1d": 0.53,
+      "change_3d": -10.69,
+      "change_7d": -9.33,
       "phase": "🟢 Vroeg momentum",
-      "price": 0.9991
+      "price": 0.0005132
     },
-    "GROVE": {
+    "IMU": {
+      "score": 37,
+      "technical_score": 42,
+      "change_1d": -4.1,
+      "change_3d": -29.96,
+      "change_7d": -12.95,
+      "phase": "🟡 Neutraal",
+      "price": 0.000975
+    },
+    "GOAT": {
       "score": 37,
       "technical_score": 37,
-      "change_1d": -2.77,
-      "change_3d": -21.9,
-      "change_7d": -21.59,
+      "change_1d": -0.82,
+      "change_3d": -21.24,
+      "change_7d": -18.12,
       "phase": "🟡 Neutraal",
-      "price": 0.003548
+      "price": 0.00843
+    },
+    "ZIL": {
+      "score": 37,
+      "technical_score": 37,
+      "change_1d": -0.81,
+      "change_3d": -23.33,
+      "change_7d": -18.75,
+      "phase": "🟡 Neutraal",
+      "price": 0.00061
+    },
+    "KSM": {
+      "score": 37,
+      "technical_score": 37,
+      "change_1d": -1.91,
+      "change_3d": -21.03,
+      "change_7d": -20.73,
+      "phase": "🟡 Neutraal",
+      "price": 1.7873
+    },
+    "POND": {
+      "score": 37,
+      "technical_score": 37,
+      "change_1d": -4.47,
+      "change_3d": 0.78,
+      "change_7d": 2.44,
+      "phase": "🟡 Neutraal",
+      "price": 0.0008014
+    },
+    "GAS": {
+      "score": 37,
+      "technical_score": 37,
+      "change_1d": 2.99,
+      "change_3d": -16.32,
+      "change_7d": -11.14,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.7456
+    },
+    "YB": {
+      "score": 37,
+      "technical_score": 33,
+      "change_1d": -4.36,
+      "change_3d": -17.12,
+      "change_7d": -3.04,
+      "phase": "🟡 Neutraal",
+      "price": 0.05264
     },
     "INX": {
       "score": 37,
       "technical_score": 32,
-      "change_1d": -42.38,
-      "change_3d": -47.78,
-      "change_7d": -36.85,
+      "change_1d": -16.28,
+      "change_3d": -49.58,
+      "change_7d": -38.33,
       "phase": "🟡 Neutraal",
       "price": 0.002381
     },
-    "DRIFT": {
-      "score": 37,
-      "technical_score": 32,
-      "change_1d": -27.77,
-      "change_3d": -38.05,
-      "change_7d": -25.95,
+    "GRAM": {
+      "score": 36,
+      "technical_score": 49,
+      "change_1d": 13.95,
+      "change_3d": -16.18,
+      "change_7d": -17.86,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.718
+    },
+    "NES": {
+      "score": 36,
+      "technical_score": 49,
+      "change_1d": 16.89,
+      "change_3d": -30.66,
+      "change_7d": -26.72,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.20234
+    },
+    "FIDA": {
+      "score": 36,
+      "technical_score": 41,
+      "change_1d": 0.75,
+      "change_3d": -20.53,
+      "change_7d": -18.18,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0094
+    },
+    "BIO": {
+      "score": 36,
+      "technical_score": 41,
+      "change_1d": -1.34,
+      "change_3d": -25.38,
+      "change_7d": -21.15,
       "phase": "🟡 Neutraal",
-      "price": 0.005879
+      "price": 0.010251
+    },
+    "AI": {
+      "score": 36,
+      "technical_score": 41,
+      "change_1d": -2.01,
+      "change_3d": -31.33,
+      "change_7d": -27.96,
+      "phase": "🟡 Neutraal",
+      "price": 0.009371
+    },
+    "VERONA": {
+      "score": 36,
+      "technical_score": 41,
+      "change_1d": -2.48,
+      "change_3d": -9.45,
+      "change_7d": -7.24,
+      "phase": "🟡 Neutraal",
+      "price": 0.07195
+    },
+    "CTC": {
+      "score": 36,
+      "technical_score": 41,
+      "change_1d": -4.97,
+      "change_3d": -18.65,
+      "change_7d": -16.82,
+      "phase": "🟡 Neutraal",
+      "price": 0.04668
+    },
+    "TOWNS": {
+      "score": 36,
+      "technical_score": 36,
+      "change_1d": -1.14,
+      "change_3d": -33.82,
+      "change_7d": -32.54,
+      "phase": "🟡 Neutraal",
+      "price": 0.0005354
     },
     "CHIP": {
-      "score": 37,
-      "technical_score": 32,
-      "change_1d": -25.53,
-      "change_3d": -40.26,
-      "change_7d": -32.47,
-      "phase": "🟡 Neutraal",
-      "price": 0.016333
-    },
-    "AUDIO": {
-      "score": 36,
-      "technical_score": 41,
-      "change_1d": -18.51,
-      "change_3d": -25.12,
-      "change_7d": -25.38,
-      "phase": "🟡 Neutraal",
-      "price": 0.006953
-    },
-    "DEGEN": {
-      "score": 36,
-      "technical_score": 41,
-      "change_1d": -18.87,
-      "change_3d": -23.72,
-      "change_7d": -24.26,
-      "phase": "🟡 Neutraal",
-      "price": 0.00045001
-    },
-    "TRIA": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -28.97,
-      "change_3d": -23.59,
-      "change_7d": -11.65,
+      "change_1d": -6.82,
+      "change_3d": -36.15,
+      "change_7d": -29.76,
       "phase": "🟡 Neutraal",
-      "price": 0.001616
+      "price": 0.016866
     },
-    "TRAC": {
+    "LUMIA": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -13.58,
-      "change_3d": -23.49,
-      "change_7d": -25.65,
-      "phase": "🟡 Neutraal",
-      "price": 0.17194
+      "change_1d": 0.9,
+      "change_3d": -34.75,
+      "change_7d": -34.55,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.035635
     },
-    "FLR": {
+    "DUSK": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -16.38,
-      "change_3d": -24.57,
-      "change_7d": -26.99,
+      "change_1d": -6.86,
+      "change_3d": -23.03,
+      "change_7d": -24.37,
       "phase": "🟡 Neutraal",
-      "price": 0.003315
-    },
-    "HMSTR": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -14.51,
-      "change_3d": -20.45,
-      "change_7d": -23.84,
-      "phase": "🟡 Neutraal",
-      "price": 8.101e-05
+      "price": 0.041911
     },
     "FORM": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -19.23,
-      "change_3d": -33.39,
-      "change_7d": -31.28,
+      "change_1d": -2.49,
+      "change_3d": -31.18,
+      "change_7d": -29.64,
       "phase": "🟡 Neutraal",
-      "price": 0.10306
+      "price": 0.10457
     },
-    "HAEDAL": {
+    "SAFE": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -20.28,
-      "change_3d": -34.35,
-      "change_7d": -39.39,
-      "phase": "🟡 Neutraal",
-      "price": 0.010851
+      "change_1d": 0.93,
+      "change_3d": -33.48,
+      "change_7d": -25.43,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.053289
     },
-    "ROBO": {
+    "EDU": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -21.86,
-      "change_3d": -30.91,
-      "change_7d": -37.09,
+      "change_1d": -11.59,
+      "change_3d": -43.16,
+      "change_7d": -48.9,
       "phase": "🟡 Neutraal",
-      "price": 0.001869
+      "price": 0.02227
     },
-    "SOON": {
+    "MOCA": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -10.98,
-      "change_3d": -20.65,
-      "change_7d": -13.25,
+      "change_1d": -1.78,
+      "change_3d": -23.45,
+      "change_7d": -18.66,
       "phase": "🟡 Neutraal",
-      "price": 0.19345
+      "price": 0.003967
     },
-    "BRETT": {
+    "COW": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -14.81,
-      "change_3d": -26.46,
-      "change_7d": -16.32,
+      "change_1d": -5.7,
+      "change_3d": -23.97,
+      "change_7d": -17.91,
       "phase": "🟡 Neutraal",
-      "price": 0.0022642
+      "price": 0.06993
+    },
+    "CATI": {
+      "score": 36,
+      "technical_score": 36,
+      "change_1d": -2.86,
+      "change_3d": -21.76,
+      "change_7d": -19.96,
+      "phase": "🟡 Neutraal",
+      "price": 0.026121
     },
     "BICO": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -27.03,
-      "change_3d": -34.09,
-      "change_7d": -33.03,
+      "change_1d": -0.04,
+      "change_3d": -32.21,
+      "change_7d": -29.33,
       "phase": "🟡 Neutraal",
-      "price": 0.006507
+      "price": 0.006673
     },
-    "RE": {
+    "MANTRA": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -15.87,
-      "change_3d": -22.54,
-      "change_7d": -22.79,
-      "phase": "🟡 Neutraal",
-      "price": 0.14048
+      "change_1d": 0.74,
+      "change_3d": -22.73,
+      "change_7d": -20.55,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.001493
     },
-    "CNPY": {
+    "CROSS": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -16.25,
-      "change_3d": -17.99,
-      "change_7d": -34.88,
+      "change_1d": -10.05,
+      "change_3d": -20.28,
+      "change_7d": -14.48,
       "phase": "🟡 Neutraal",
-      "price": 0.04887
+      "price": 0.096591
     },
-    "PIXEL": {
+    "TLM": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -23.27,
-      "change_3d": -32.63,
-      "change_7d": -26.03,
+      "change_1d": -3.53,
+      "change_3d": -25.73,
+      "change_7d": -26.46,
       "phase": "🟡 Neutraal",
-      "price": 0.0019218
+      "price": 0.0006291
     },
-    "ALT": {
+    "ARKM": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -19.25,
-      "change_3d": -25.17,
-      "change_7d": -22.17,
+      "change_1d": -1.46,
+      "change_3d": -19.94,
+      "change_7d": -16.93,
       "phase": "🟡 Neutraal",
-      "price": 0.0030003
+      "price": 0.05144
     },
-    "2Z": {
+    "BABY": {
       "score": 36,
       "technical_score": 36,
-      "change_1d": -20.7,
-      "change_3d": -30.15,
-      "change_7d": -26.99,
+      "change_1d": -5.68,
+      "change_3d": -32.68,
+      "change_7d": -39.03,
       "phase": "🟡 Neutraal",
-      "price": 0.010589
+      "price": 0.005396
     },
-    "NOM": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -23.23,
-      "change_3d": -28.77,
-      "change_7d": -29.3,
-      "phase": "🟡 Neutraal",
-      "price": 0.0007437
+    "MEME": {
+      "score": 34,
+      "technical_score": 55,
+      "change_1d": 22.1,
+      "change_3d": -33.41,
+      "change_7d": 46.23,
+      "phase": "🟠 Mogelijk laat",
+      "price": 0.00037347
     },
-    "SAPIEN": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -19.4,
-      "change_3d": -29.81,
-      "change_7d": -33.29,
+    "MAV": {
+      "score": 34,
+      "technical_score": 39,
+      "change_1d": -3.72,
+      "change_3d": -23.58,
+      "change_7d": -19.43,
       "phase": "🟡 Neutraal",
-      "price": 0.022399
+      "price": 0.004687
     },
-    "DOGS": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -20.73,
-      "change_3d": -30.95,
-      "change_7d": -25.31,
+    "ASTR": {
+      "score": 34,
+      "technical_score": 39,
+      "change_1d": -9.36,
+      "change_3d": -22.15,
+      "change_7d": -20.54,
       "phase": "🟡 Neutraal",
-      "price": 1.6691e-05
+      "price": 0.0031641
+    },
+    "WAXP": {
+      "score": 34,
+      "technical_score": 39,
+      "change_1d": -3.22,
+      "change_3d": -21.23,
+      "change_7d": -21.49,
+      "phase": "🟡 Neutraal",
+      "price": 0.0024237
+    },
+    "DRIFT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -5.92,
+      "change_3d": -36.3,
+      "change_7d": -22.41,
+      "phase": "🟡 Neutraal",
+      "price": 0.006118
+    },
+    "LSK": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.65,
+      "change_3d": -22.35,
+      "change_7d": -24.95,
+      "phase": "🟡 Neutraal",
+      "price": 0.09413
+    },
+    "VSN": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.56,
+      "change_3d": -11.37,
+      "change_7d": 0.32,
+      "phase": "🟡 Neutraal",
+      "price": 0.030668
+    },
+    "KAT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.52,
+      "change_3d": -29.87,
+      "change_7d": -29.95,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.001869
+    },
+    "AXS": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.28,
+      "change_3d": -22.38,
+      "change_7d": -19.85,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.4505
+    },
+    "CTK": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 0.86,
+      "change_3d": -21.91,
+      "change_7d": -18.56,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.04901
+    },
+    "XAN": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 3.14,
+      "change_3d": -18.37,
+      "change_7d": -6.41,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0064564
+    },
+    "OP": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 3.47,
+      "change_3d": -15.29,
+      "change_7d": -6.71,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.05672
+    },
+    "PROVE": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 2.24,
+      "change_3d": -21.64,
+      "change_7d": -19.65,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.09412
+    },
+    "HNT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 4.88,
+      "change_3d": -12.8,
+      "change_7d": -16.34,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.167
+    },
+    "MAVIA": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.55,
+      "change_3d": -25.89,
+      "change_7d": -22.87,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.014578
+    },
+    "NMR": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -1.49,
+      "change_3d": -16.31,
+      "change_7d": -14.69,
+      "phase": "🟡 Neutraal",
+      "price": 5.4248
+    },
+    "SUPER": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -1.31,
+      "change_3d": -19.72,
+      "change_7d": -20.28,
+      "phase": "🟡 Neutraal",
+      "price": 0.08349
+    },
+    "ATH": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 2.16,
+      "change_3d": -28.15,
+      "change_7d": -26.62,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0023417
+    },
+    "BEL": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 0.16,
+      "change_3d": -18.02,
+      "change_7d": -16.35,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.061356
+    },
+    "POPCAT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.62,
+      "change_3d": -22.73,
+      "change_7d": -18.5,
+      "phase": "🟡 Neutraal",
+      "price": 0.019903
+    },
+    "IO": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.85,
+      "change_3d": -27.21,
+      "change_7d": -27.45,
+      "phase": "🟡 Neutraal",
+      "price": 0.06228
+    },
+    "ZKJ": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.1,
+      "change_3d": -25.96,
+      "change_7d": -35.05,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.001931
+    },
+    "HMSTR": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.31,
+      "change_3d": -21.03,
+      "change_7d": -23.91,
+      "phase": "🟡 Neutraal",
+      "price": 8.074e-05
+    },
+    "DOS": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.3,
+      "change_3d": -34.78,
+      "change_7d": -32.57,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.04354
+    },
+    "SIGN": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 0.55,
+      "change_3d": -18.6,
+      "change_7d": -9.9,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.006799
+    },
+    "KERNEL": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 2.49,
+      "change_3d": -20.31,
+      "change_7d": -14.86,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.030379
+    },
+    "ACH": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.07,
+      "change_3d": -16.06,
+      "change_7d": -15.96,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0027089
+    },
+    "CETUS": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -1.49,
+      "change_3d": -15.81,
+      "change_7d": -15.31,
+      "phase": "🟡 Neutraal",
+      "price": 0.011351
+    },
+    "EIGEN": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.53,
+      "change_3d": -35.7,
+      "change_7d": -34.85,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.06218
+    },
+    "SPK": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.48,
+      "change_3d": -18.34,
+      "change_7d": -8.07,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.010327
+    },
+    "HAEDAL": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 2.27,
+      "change_3d": -32.14,
+      "change_7d": -37.42,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.011256
     },
     "RED": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -16.91,
-      "change_3d": -27.34,
-      "change_7d": -25.51,
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.55,
+      "change_3d": -25.88,
+      "change_7d": -20.83,
       "phase": "🟡 Neutraal",
-      "price": 0.06709
+      "price": 0.06927
     },
-    "AVA": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -13.32,
-      "change_3d": -25.53,
-      "change_7d": -20.82,
+    "NOS": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -4.43,
+      "change_3d": -20.76,
+      "change_7d": -18.75,
       "phase": "🟡 Neutraal",
-      "price": 0.15813
+      "price": 0.22606
     },
-    "HOME": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -27.04,
-      "change_3d": -30.8,
-      "change_7d": -23.86,
+    "ID": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.62,
+      "change_3d": -19.57,
+      "change_7d": -17.25,
       "phase": "🟡 Neutraal",
-      "price": 0.002795
+      "price": 0.014828
     },
-    "FUN": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -20.24,
-      "change_3d": -29.26,
-      "change_7d": -19.29,
+    "WCT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.87,
+      "change_3d": -19.94,
+      "change_7d": -18.84,
       "phase": "🟡 Neutraal",
-      "price": 0.007595
+      "price": 0.02074
     },
-    "POWR": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -12.08,
-      "change_3d": -18.3,
-      "change_7d": -17.59,
+    "ROSE": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.41,
+      "change_3d": -24.48,
+      "change_7d": -24.05,
       "phase": "🟡 Neutraal",
-      "price": 0.029436
+      "price": 0.002953
     },
-    "ALICE": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -22.59,
-      "change_3d": -29.74,
-      "change_7d": -26.32,
+    "ZBCN": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -3.34,
+      "change_3d": -13.83,
+      "change_7d": -14.3,
       "phase": "🟡 Neutraal",
-      "price": 0.06582
-    },
-    "CHZ": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -20.22,
-      "change_3d": -26.41,
-      "change_7d": -23.79,
-      "phase": "🟡 Neutraal",
-      "price": 0.00601
-    },
-    "JTO": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -20.01,
-      "change_3d": -34.3,
-      "change_7d": -32.4,
-      "phase": "🟡 Neutraal",
-      "price": 0.13842
-    },
-    "NEIRO": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -25.1,
-      "change_3d": -33.7,
-      "change_7d": -25.12,
-      "phase": "🟡 Neutraal",
-      "price": 3.1232e-05
-    },
-    "RUNE": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -18.68,
-      "change_3d": -31.42,
-      "change_7d": -29.21,
-      "phase": "🟡 Neutraal",
-      "price": 0.36565
+      "price": 0.0012499
     },
     "NEO": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -17.67,
-      "change_3d": -23.47,
-      "change_7d": -19.61,
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.72,
+      "change_3d": -19.03,
+      "change_7d": -16.17,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.1336
+    },
+    "BAT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 3.11,
+      "change_3d": -16.8,
+      "change_7d": -17.85,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0547
+    },
+    "CSPR": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.17,
+      "change_3d": -15.13,
+      "change_7d": -15.73,
       "phase": "🟡 Neutraal",
-      "price": 1.0845
+      "price": 0.0013315
+    },
+    "GNO": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -5.51,
+      "change_3d": -19.21,
+      "change_7d": -14.68,
+      "phase": "🟡 Neutraal",
+      "price": 64.71
+    },
+    "ALT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 2.9,
+      "change_3d": -21.21,
+      "change_7d": -18.82,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0031308
+    },
+    "SUSHI": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.58,
+      "change_3d": -21.61,
+      "change_7d": -17.36,
+      "phase": "🟡 Neutraal",
+      "price": 0.10786
+    },
+    "RSR": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.83,
+      "change_3d": -18.87,
+      "change_7d": -19.14,
+      "phase": "🟡 Neutraal",
+      "price": 0.0008941
+    },
+    "BAND": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -3.46,
+      "change_3d": -20.46,
+      "change_7d": -20.07,
+      "phase": "🟡 Neutraal",
+      "price": 0.11005
+    },
+    "MIRA": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.64,
+      "change_3d": -24.88,
+      "change_7d": -22.17,
+      "phase": "🟡 Neutraal",
+      "price": 0.020953
+    },
+    "ZORA": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.24,
+      "change_3d": -22.98,
+      "change_7d": -19.36,
+      "phase": "🟡 Neutraal",
+      "price": 0.002962
+    },
+    "ALICE": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.84,
+      "change_3d": -24.42,
+      "change_7d": -22.31,
+      "phase": "🟡 Neutraal",
+      "price": 0.06931
+    },
+    "CLEAR": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -9.89,
+      "change_3d": -30.83,
+      "change_7d": null,
+      "phase": "🟡 Neutraal",
+      "price": 0.011675
+    },
+    "SNX": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.46,
+      "change_3d": -22.92,
+      "change_7d": -20.81,
+      "phase": "🟡 Neutraal",
+      "price": 0.10047
+    },
+    "FLOCK": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -1.08,
+      "change_3d": -29.17,
+      "change_7d": -24.52,
+      "phase": "🟡 Neutraal",
+      "price": 0.018847
+    },
+    "OPEN": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 3.97,
+      "change_3d": -20.41,
+      "change_7d": -20.89,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.05522
+    },
+    "REZ": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 1.58,
+      "change_3d": -24.31,
+      "change_7d": -5.71,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0020108
+    },
+    "0G": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.12,
+      "change_3d": -28.16,
+      "change_7d": -26.74,
+      "phase": "🟡 Neutraal",
+      "price": 0.06654
+    },
+    "LQTY": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -2.75,
+      "change_3d": -23.08,
+      "change_7d": -16.92,
+      "phase": "🟡 Neutraal",
+      "price": 0.09776
+    },
+    "TRIA": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 4.24,
+      "change_3d": -26.06,
+      "change_7d": -7.37,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.001646
+    },
+    "GMT": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.38,
+      "change_3d": -21.45,
+      "change_7d": -19.55,
+      "phase": "🟡 Neutraal",
+      "price": 0.003696
+    },
+    "SAPIEN": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 0.91,
+      "change_3d": -25.86,
+      "change_7d": -29.54,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.023366
+    },
+    "JTO": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 0.75,
+      "change_3d": -31.78,
+      "change_7d": -29.31,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.14455
     },
     "AVNT": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -19.33,
-      "change_3d": -26.5,
-      "change_7d": -21.96,
-      "phase": "🟡 Neutraal",
-      "price": 0.04107
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 4.02,
+      "change_3d": -23.05,
+      "change_7d": -18.74,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.04291
     },
-    "HUMA": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -10.33,
-      "change_3d": -23.07,
-      "change_7d": -21.8,
+    "CNPY": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 9.48,
+      "change_3d": -15.84,
+      "change_7d": -30.71,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.05121
+    },
+    "RUNE": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": -0.28,
+      "change_3d": -26.61,
+      "change_7d": -27.17,
       "phase": "🟡 Neutraal",
-      "price": 0.004533
+      "price": 0.38172
+    },
+    "NIL": {
+      "score": 34,
+      "technical_score": 34,
+      "change_1d": 2.14,
+      "change_3d": -21.11,
+      "change_7d": -21.75,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.029877
+    },
+    "SCR": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": 0.37,
+      "change_3d": -20.98,
+      "change_7d": -16.93,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.01214
+    },
+    "ZKC": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": 0.48,
+      "change_3d": -21.55,
+      "change_7d": -20.03,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.015186
+    },
+    "HOME": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": -1.44,
+      "change_3d": -26.36,
+      "change_7d": -18.74,
+      "phase": "🟡 Neutraal",
+      "price": 0.002946
+    },
+    "NOM": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": 2.15,
+      "change_3d": -25.96,
+      "change_7d": -26.81,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0007655
+    },
+    "TWT": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": 2.99,
+      "change_3d": -24.41,
+      "change_7d": -23.81,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.20131
+    },
+    "SSV": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": -0.87,
+      "change_3d": -14.98,
+      "change_7d": -28.98,
+      "phase": "🟡 Neutraal",
+      "price": 1.6956
+    },
+    "UMA": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": 0.12,
+      "change_3d": -19.26,
+      "change_7d": -18.24,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.16873
+    },
+    "SWELL": {
+      "score": 33,
+      "technical_score": 37,
+      "change_1d": -15.11,
+      "change_3d": -20.68,
+      "change_7d": -26.84,
+      "phase": "🟡 Neutraal",
+      "price": 0.0003252
+    },
+    "WELL": {
+      "score": 32,
+      "technical_score": 49,
+      "change_1d": 17.6,
+      "change_3d": -15.02,
+      "change_7d": -13.97,
+      "phase": "🟡 Lopend momentum",
+      "price": 0.0009073
+    },
+    "RARE": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -4.33,
+      "change_3d": -18.09,
+      "change_7d": -12.09,
+      "phase": "🟡 Neutraal",
+      "price": 0.008422
+    },
+    "AGLD": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -9.72,
+      "change_3d": -26.02,
+      "change_7d": -25.9,
+      "phase": "🟡 Neutraal",
+      "price": 0.0883
+    },
+    "GLMR": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -9.45,
+      "change_3d": -21.14,
+      "change_7d": -24.96,
+      "phase": "🟡 Neutraal",
+      "price": 0.00416
+    },
+    "ROBO": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -0.99,
+      "change_3d": -31.03,
+      "change_7d": -32.83,
+      "phase": "🟡 Neutraal",
+      "price": 0.001903
+    },
+    "CELO": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -2.02,
+      "change_3d": -21.25,
+      "change_7d": -21.43,
+      "phase": "🟡 Neutraal",
+      "price": 0.041495
+    },
+    "DYDX": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -2.48,
+      "change_3d": -26.78,
+      "change_7d": -22.44,
+      "phase": "🟡 Neutraal",
+      "price": 0.04759
+    },
+    "SHELL": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -10.18,
+      "change_3d": -29.84,
+      "change_7d": -23.94,
+      "phase": "🟡 Neutraal",
+      "price": 0.01859
+    },
+    "AUCTION": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -13.72,
+      "change_3d": -24.26,
+      "change_7d": -26.19,
+      "phase": "🟡 Neutraal",
+      "price": 1.7435
+    },
+    "ME": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -17.13,
+      "change_3d": -26.49,
+      "change_7d": -27.93,
+      "phase": "🟡 Neutraal",
+      "price": 0.02284
+    },
+    "CHR": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -3.86,
+      "change_3d": -26.98,
+      "change_7d": -22.64,
+      "phase": "🟡 Neutraal",
+      "price": 0.008998
+    },
+    "ALLO": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -9.78,
+      "change_3d": -22.71,
+      "change_7d": -18.74,
+      "phase": "🟡 Neutraal",
+      "price": 0.083601
+    },
+    "SFP": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -2.59,
+      "change_3d": -23.54,
+      "change_7d": -25.02,
+      "phase": "🟡 Neutraal",
+      "price": 0.11526
+    },
+    "ARK": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -6.67,
+      "change_3d": -19.99,
+      "change_7d": -24.13,
+      "phase": "🟡 Neutraal",
+      "price": 0.087
+    },
+    "GLM": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -10.31,
+      "change_3d": -20.47,
+      "change_7d": -23.08,
+      "phase": "🟡 Neutraal",
+      "price": 0.06596
+    },
+    "GMX": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -6.71,
+      "change_3d": -22.16,
+      "change_7d": -22.36,
+      "phase": "🟡 Neutraal",
+      "price": 6.0114
+    },
+    "YGG": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -4.84,
+      "change_3d": -21.51,
+      "change_7d": -15.81,
+      "phase": "🟡 Neutraal",
+      "price": 0.01553
+    },
+    "NEX": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -0.22,
+      "change_3d": -15.03,
+      "change_7d": -15.61,
+      "phase": "🟡 Neutraal",
+      "price": 4.092e-07
+    },
+    "CTSI": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -2.84,
+      "change_3d": -22.25,
+      "change_7d": -21.17,
+      "phase": "🟡 Neutraal",
+      "price": 0.014046
+    },
+    "FRAX": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -5.72,
+      "change_3d": -19.54,
+      "change_7d": -17.99,
+      "phase": "🟡 Neutraal",
+      "price": 0.14077
+    },
+    "C98": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -3.66,
+      "change_3d": -25.9,
+      "change_7d": -21.95,
+      "phase": "🟡 Neutraal",
+      "price": 0.006006
+    },
+    "WMTX": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -1.31,
+      "change_3d": -4.34,
+      "change_7d": -4.24,
+      "phase": "🟡 Neutraal",
+      "price": 0.013675
+    },
+    "BTT": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -3.62,
+      "change_3d": -12.54,
+      "change_7d": -11.78,
+      "phase": "🟡 Neutraal",
+      "price": 2.4554e-07
+    },
+    "PUNDIX": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -14.8,
+      "change_3d": -22.57,
+      "change_7d": -20.99,
+      "phase": "🟡 Neutraal",
+      "price": 0.05324
+    },
+    "GIGA": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -3.48,
+      "change_3d": -17.61,
+      "change_7d": -17.65,
+      "phase": "🟡 Neutraal",
+      "price": 0.0009944
+    },
+    "WIN": {
+      "score": 32,
+      "technical_score": 36,
+      "change_1d": -2.57,
+      "change_3d": -26.15,
+      "change_7d": -28.96,
+      "phase": "🟡 Neutraal",
+      "price": 3.613e-05
+    },
+    "SENT": {
+      "score": 32,
+      "technical_score": 26,
+      "change_1d": -2.62,
+      "change_3d": -25.35,
+      "change_7d": -19.53,
+      "phase": "🟡 Neutraal",
+      "price": 0.018079
+    },
+    "VELO": {
+      "score": 32,
+      "technical_score": 26,
+      "change_1d": -4.13,
+      "change_3d": -30.42,
+      "change_7d": -23.64,
+      "phase": "🟡 Neutraal",
+      "price": 0.0016885
+    },
+    "O": {
+      "score": 31,
+      "technical_score": 55,
+      "change_1d": 13.63,
+      "change_3d": 62.95,
+      "change_7d": 2.84,
+      "phase": "🟠 Mogelijk laat",
+      "price": 0.7971
+    },
+    "WOO": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -4.37,
+      "change_3d": -17.69,
+      "change_7d": -18.56,
+      "phase": "🟡 Neutraal",
+      "price": 0.006189
     },
     "ANKR": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -14.22,
-      "change_3d": -22.85,
-      "change_7d": -21.38,
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -2.68,
+      "change_3d": -20.21,
+      "change_7d": -19.37,
       "phase": "🟡 Neutraal",
-      "price": 0.002215
+      "price": 0.0022674
     },
-    "LUNA2": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -14.57,
-      "change_3d": -20.77,
-      "change_7d": -18.64,
+    "SLX": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -1.7,
+      "change_3d": -31.91,
+      "change_7d": -35.59,
       "phase": "🟡 Neutraal",
-      "price": 0.022786
+      "price": 0.0179
     },
-    "BIO": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -21.54,
-      "change_3d": -29.11,
-      "change_7d": -26.88,
+    "MOG": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 0.48,
+      "change_3d": -21.13,
+      "change_7d": -18.05,
+      "phase": "🟢 Vroeg momentum",
+      "price": 6.029e-08
+    },
+    "DYM": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.07,
+      "change_3d": -24.03,
+      "change_7d": -22.62,
       "phase": "🟡 Neutraal",
-      "price": 0.009683
+      "price": 0.007456
+    },
+    "EDEN": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.74,
+      "change_3d": -21.11,
+      "change_7d": -22.88,
+      "phase": "🟡 Neutraal",
+      "price": 0.030589
+    },
+    "DOGS": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 2.54,
+      "change_3d": -21.58,
+      "change_7d": -20.85,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.777e-05
+    },
+    "MTL": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -1.26,
+      "change_3d": -20.32,
+      "change_7d": -20.91,
+      "phase": "🟡 Neutraal",
+      "price": 0.14772
+    },
+    "CHZ": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 3.08,
+      "change_3d": -20.58,
+      "change_7d": -19.24,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.006362
+    },
+    "MLN": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -5.53,
+      "change_3d": -19.54,
+      "change_7d": -19.84,
+      "phase": "🟡 Neutraal",
+      "price": 0.777
+    },
+    "IOST": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -1.66,
+      "change_3d": -20.44,
+      "change_7d": -19.34,
+      "phase": "🟡 Neutraal",
+      "price": 0.0004258
+    },
+    "AEVO": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.83,
+      "change_3d": -19.42,
+      "change_7d": -19.29,
+      "phase": "🟡 Neutraal",
+      "price": 0.011481
+    },
+    "XAI": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.76,
+      "change_3d": -20.66,
+      "change_7d": -16.16,
+      "phase": "🟡 Neutraal",
+      "price": 0.0037882
+    },
+    "ZRX": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -4.6,
+      "change_3d": -18.99,
+      "change_7d": -20.34,
+      "phase": "🟡 Neutraal",
+      "price": 0.05632
+    },
+    "1INCH": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -2.59,
+      "change_3d": -17.54,
+      "change_7d": -17.73,
+      "phase": "🟡 Neutraal",
+      "price": 0.041137
     },
     "MEW": {
-      "score": 36,
-      "technical_score": 36,
-      "change_1d": -18.61,
-      "change_3d": -25.45,
-      "change_7d": -21.82,
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 1.52,
+      "change_3d": -19.59,
+      "change_7d": -16.77,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.00022267
+    },
+    "LAPTOP": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 0.38,
+      "change_3d": -26.32,
+      "change_7d": -39.92,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.01061
+    },
+    "FUN": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -4.5,
+      "change_3d": -27.62,
+      "change_7d": -14.86,
       "phase": "🟡 Neutraal",
-      "price": 0.00021098
+      "price": 0.00779
+    },
+    "F": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 1.4,
+      "change_3d": -19.51,
+      "change_7d": -17.21,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0016
     },
     "EGLD": {
-      "score": 36,
-      "technical_score": 36,
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 3.86,
+      "change_3d": -19.86,
+      "change_7d": -20.11,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.6142
+    },
+    "NOT": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 0.47,
+      "change_3d": -24.67,
+      "change_7d": -23.93,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.00019328
+    },
+    "ARPA": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -1.04,
+      "change_3d": -14.87,
+      "change_7d": -13.75,
+      "phase": "🟡 Neutraal",
+      "price": 0.0058114
+    },
+    "BLUR": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 0.44,
+      "change_3d": -18.34,
+      "change_7d": -45.58,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.002953
+    },
+    "APE": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -4.18,
+      "change_3d": -39.61,
+      "change_7d": -48.75,
+      "phase": "🟡 Neutraal",
+      "price": 0.03189
+    },
+    "RON": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -2.99,
+      "change_3d": -22.34,
+      "change_7d": -19.9,
+      "phase": "🟡 Neutraal",
+      "price": 0.024946
+    },
+    "XYO": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 3.26,
+      "change_3d": -17.21,
+      "change_7d": -20.85,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0017596
+    },
+    "CELR": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.43,
+      "change_3d": -18.35,
+      "change_7d": -16.71,
+      "phase": "🟡 Neutraal",
+      "price": 0.0013781
+    },
+    "2Z": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -1.45,
+      "change_3d": -25.79,
+      "change_7d": -22.56,
+      "phase": "🟡 Neutraal",
+      "price": 0.011134
+    },
+    "CYBER": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 2.07,
+      "change_3d": -13.26,
+      "change_7d": -16.17,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.14806
+    },
+    "MASK": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -2.23,
+      "change_3d": -17.42,
+      "change_7d": -17.19,
+      "phase": "🟡 Neutraal",
+      "price": 0.19842
+    },
+    "CTR": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -7.37,
+      "change_3d": -15.77,
+      "change_7d": -2.06,
+      "phase": "🟡 Neutraal",
+      "price": 0.013331
+    },
+    "NEWT": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.53,
+      "change_3d": -19.54,
+      "change_7d": -18.18,
+      "phase": "🟡 Neutraal",
+      "price": 0.025454
+    },
+    "AVA": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 2.16,
+      "change_3d": -23.63,
+      "change_7d": -19.88,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.16439
+    },
+    "AXIS": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -1.6,
+      "change_3d": -20.33,
+      "change_7d": -23.31,
+      "phase": "🟡 Neutraal",
+      "price": 0.049218
+    },
+    "BREV": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -3.67,
+      "change_3d": -19.4,
+      "change_7d": -16.74,
+      "phase": "🟡 Neutraal",
+      "price": 0.04014
+    },
+    "LMWR": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -6.16,
+      "change_3d": -15.4,
+      "change_7d": -22.3,
+      "phase": "🟡 Neutraal",
+      "price": 0.0044
+    },
+    "PONKE": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -2.67,
+      "change_3d": -19.32,
+      "change_7d": -21.66,
+      "phase": "🟡 Neutraal",
+      "price": 0.009318
+    },
+    "SOSO": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 2.0,
+      "change_3d": -8.73,
+      "change_7d": -24.89,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.22987
+    },
+    "T": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 0.83,
+      "change_3d": -21.06,
+      "change_7d": -23.2,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0027109
+    },
+    "MANTA": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.57,
+      "change_3d": -24.52,
+      "change_7d": -22.83,
+      "phase": "🟡 Neutraal",
+      "price": 0.023257
+    },
+    "SOLV": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 0.89,
+      "change_3d": -17.22,
+      "change_7d": -15.18,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.0030276
+    },
+    "G": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.45,
+      "change_3d": -25.79,
+      "change_7d": -22.51,
+      "phase": "🟡 Neutraal",
+      "price": 0.0019442
+    },
+    "FLUX": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -1.66,
+      "change_3d": -24.27,
+      "change_7d": -24.53,
+      "phase": "🟡 Neutraal",
+      "price": 0.034204
+    },
+    "BNT": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -3.71,
+      "change_3d": -18.4,
+      "change_7d": -17.38,
+      "phase": "🟡 Neutraal",
+      "price": 0.16074
+    },
+    "DEGEN": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -10.89,
+      "change_3d": -25.88,
+      "change_7d": -27.36,
+      "phase": "🟡 Neutraal",
+      "price": 0.00042858
+    },
+    "BLEND": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.55,
+      "change_3d": -21.74,
+      "change_7d": -21.7,
+      "phase": "🟡 Neutraal",
+      "price": 0.03074
+    },
+    "FOLD": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 3.21,
+      "change_3d": -26.49,
+      "change_7d": -21.82,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.019544
+    },
+    "CAT": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 2.93,
+      "change_3d": -22.67,
+      "change_7d": -14.35,
+      "phase": "🟢 Vroeg momentum",
+      "price": 1.001e-06
+    },
+    "LAYER": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": -0.98,
+      "change_3d": -26.32,
+      "change_7d": -29.34,
+      "phase": "🟡 Neutraal",
+      "price": 0.027974
+    },
+    "GTC": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 2.76,
+      "change_3d": -23.53,
+      "change_7d": -16.95,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.087624
+    },
+    "AGI": {
+      "score": 30,
+      "technical_score": 34,
+      "change_1d": 1.08,
+      "change_3d": -18.41,
+      "change_7d": -24.86,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.002086
+    },
+    "FLUID": {
+      "score": 30,
+      "technical_score": 29,
       "change_1d": -15.25,
-      "change_3d": -23.65,
-      "change_7d": -21.98,
+      "change_3d": -35.48,
+      "change_7d": -34.4,
       "phase": "🟡 Neutraal",
-      "price": 1.5676
+      "price": 0.8806
     },
-    "DRV": {
-      "score": 36,
-      "technical_score": 31,
-      "change_1d": -11.39,
-      "change_3d": -21.84,
-      "change_7d": -8.98,
+    "EURC": {
+      "score": 30,
+      "technical_score": 24,
+      "change_1d": -0.03,
+      "change_3d": 0.0,
+      "change_7d": 0.01,
       "phase": "🟡 Neutraal",
-      "price": 0.28956
+      "price": 1.00002
     },
-    "LTC": {
-      "score": 36,
-      "technical_score": 26,
-      "change_1d": -18.2,
-      "change_3d": -25.5,
-      "change_7d": -27.22,
-      "phase": "🟡 Neutraal",
-      "price": 29.093
+    "GWEI": {
+      "score": 30,
+      "technical_score": 24,
+      "change_1d": 3.74,
+      "change_3d": -6.88,
+      "change_7d": -2.42,
+      "phase": "🟢 Vroeg momentum",
+      "price": 0.008107
     },
-    "ARB": {
-      "score": 36,
-      "technical_score": 26,
-      "change_1d": -22.95,
-      "change_3d": -20.52,
-      "change_7d": -14.33,
+    "ZIG": {
+      "score": 30,
+      "technical_score": 24,
+      "change_1d": -5.48,
+      "change_3d": -12.08,
+      "change_7d": -20.08,
       "phase": "🟡 Neutraal",
-      "price": 0.0869
+      "price": 0.022482
     },
-    "RENDER": {
-      "score": 36,
-      "technical_score": 26,
-      "change_1d": -17.26,
-      "change_3d": -24.62,
-      "change_7d": -26.0,
+    "EUROP": {
+      "score": 29,
+      "technical_score": 32,
+      "change_1d": -0.19,
+      "change_3d": 0.0,
+      "change_7d": -0.19,
       "phase": "🟡 Neutraal",
-      "price": 0.8966
-    },
-    "TRUMP": {
-      "score": 36,
-      "technical_score": 26,
-      "change_1d": -12.94,
-      "change_3d": -12.78,
-      "change_7d": -7.92,
-      "phase": "🟡 Neutraal",
-      "price": 0.63
-    },
-    "KAS": {
-      "score": 36,
-      "technical_score": 26,
-      "change_1d": -14.52,
-      "change_3d": -21.29,
-      "change_7d": -21.13,
-      "phase": "🟡 Neutraal",
-      "price": 0.018723
-    },
-    "SPX": {
-      "score": 36,
-      "technical_score": 26,
-      "change_1d": -18.64,
-      "change_3d": -24.39,
-      "change_7d": -20.67,
-      "phase": "🟡 Neutraal",
-      "price": 0.19507
-    },
-    "DOGE": {
-      "score": 36,
-      "technical_score": 22,
-      "change_1d": -23.19,
-      "change_3d": -28.23,
-      "change_7d": -24.12,
-      "phase": "🟡 Neutraal",
-      "price": 0.038925
-    },
-    "PNUT": {
-      "score": 35,
-      "technical_score": 25,
-      "change_1d": -24.51,
-      "change_3d": -29.78,
-      "change_7d": -20.18,
-      "phase": "🟡 Neutraal",
-      "price": 0.018886
-    },
-    "DATAIP": {
-      "score": 34,
-      "technical_score": 39,
-      "change_1d": -26.08,
-      "change_3d": -38.06,
-      "change_7d": -38.86,
-      "phase": "🟡 Neutraal",
-      "price": 0.0428
+      "price": 0.9991
     },
     "EURCV": {
-      "score": 34,
-      "technical_score": 39,
+      "score": 29,
+      "technical_score": 32,
       "change_1d": 0.0,
       "change_3d": -0.04,
       "change_7d": -0.04,
       "phase": "🟢 Vroeg momentum",
       "price": 0.9998
     },
-    "BEAM": {
-      "score": 34,
-      "technical_score": 34,
-      "change_1d": -6.04,
-      "change_3d": -9.53,
-      "change_7d": 0.77,
-      "phase": "🟡 Neutraal",
-      "price": 0.0027932
-    },
-    "DBR": {
-      "score": 34,
-      "technical_score": 34,
-      "change_1d": -4.88,
-      "change_3d": -12.03,
-      "change_7d": -12.82,
-      "phase": "🟡 Neutraal",
-      "price": 0.011094
-    },
-    "VELO": {
-      "score": 34,
-      "technical_score": 34,
-      "change_1d": -5.6,
-      "change_3d": -26.59,
-      "change_7d": -15.81,
-      "phase": "🟡 Neutraal",
-      "price": 0.0018526
-    },
-    "EPIC": {
-      "score": 34,
-      "technical_score": 34,
-      "change_1d": -10.19,
-      "change_3d": -24.1,
-      "change_7d": -23.15,
-      "phase": "🟡 Neutraal",
-      "price": 0.04196
-    },
-    "COTI": {
-      "score": 34,
-      "technical_score": 29,
-      "change_1d": -20.78,
-      "change_3d": -28.43,
-      "change_7d": -29.46,
-      "phase": "🟡 Neutraal",
-      "price": 0.005211
-    },
-    "VTHO": {
-      "score": 34,
-      "technical_score": 29,
-      "change_1d": -16.62,
-      "change_3d": -23.68,
-      "change_7d": -23.18,
-      "phase": "🟡 Neutraal",
-      "price": 0.00028639
-    },
-    "IO": {
-      "score": 34,
-      "technical_score": 29,
-      "change_1d": -22.13,
-      "change_3d": -32.91,
-      "change_7d": -31.51,
-      "phase": "🟡 Neutraal",
-      "price": 0.05885
-    },
-    "OSMO": {
-      "score": 33,
-      "technical_score": 37,
-      "change_1d": -14.65,
-      "change_3d": -22.24,
-      "change_7d": -23.61,
-      "phase": "🟡 Neutraal",
-      "price": 0.019652
-    },
-    "DGB": {
-      "score": 33,
-      "technical_score": 37,
-      "change_1d": -13.9,
-      "change_3d": -19.89,
-      "change_7d": -13.15,
-      "phase": "🟡 Neutraal",
-      "price": 0.0019493
-    },
-    "CTR": {
-      "score": 33,
-      "technical_score": 37,
-      "change_1d": -8.64,
-      "change_3d": -14.12,
-      "change_7d": -3.62,
-      "phase": "🟡 Neutraal",
-      "price": 0.013763
-    },
-    "OGN": {
-      "score": 33,
-      "technical_score": 37,
-      "change_1d": -15.15,
-      "change_3d": -21.54,
-      "change_7d": -20.88,
-      "phase": "🟡 Neutraal",
-      "price": 0.01329
-    },
-    "SFP": {
-      "score": 33,
-      "technical_score": 37,
-      "change_1d": -17.75,
-      "change_3d": -26.58,
-      "change_7d": -27.1,
-      "phase": "🟡 Neutraal",
-      "price": 0.11303
-    },
-    "AGI": {
-      "score": 33,
-      "technical_score": 37,
-      "change_1d": -14.67,
-      "change_3d": -21.22,
-      "change_7d": -25.59,
-      "phase": "🟡 Neutraal",
-      "price": 0.002001
-    },
-    "SKL": {
-      "score": 33,
-      "technical_score": 33,
-      "change_1d": -14.59,
-      "change_3d": -23.02,
-      "change_7d": -23.46,
-      "phase": "🟡 Neutraal",
-      "price": 0.0018883
-    },
-    "ROSE": {
-      "score": 33,
-      "technical_score": 33,
-      "change_1d": -20.93,
-      "change_3d": -29.24,
-      "change_7d": -27.77,
-      "phase": "🟡 Neutraal",
-      "price": 0.002814
-    },
-    "ZBCN": {
-      "score": 33,
-      "technical_score": 33,
-      "change_1d": -13.95,
-      "change_3d": -17.85,
-      "change_7d": -19.49,
-      "phase": "🟡 Neutraal",
-      "price": 0.0011989
-    },
-    "OPEN": {
-      "score": 33,
-      "technical_score": 33,
-      "change_1d": -21.32,
-      "change_3d": -23.87,
-      "change_7d": -22.08,
-      "phase": "🟡 Neutraal",
-      "price": 0.05368
-    },
-    "EIGEN": {
-      "score": 33,
-      "technical_score": 32,
-      "change_1d": -25.3,
-      "change_3d": -42.03,
-      "change_7d": -39.16,
-      "phase": "🟡 Neutraal",
-      "price": 0.05794
-    },
-    "EDU": {
-      "score": 33,
-      "technical_score": 32,
-      "change_1d": -28.22,
-      "change_3d": -40.95,
-      "change_7d": -48.12,
-      "phase": "🟡 Neutraal",
-      "price": 0.02262
-    },
-    "0G": {
-      "score": 33,
-      "technical_score": 32,
-      "change_1d": -21.63,
-      "change_3d": -33.52,
-      "change_7d": -31.57,
-      "phase": "🟡 Neutraal",
-      "price": 0.06285
-    },
-    "AMP": {
-      "score": 33,
-      "technical_score": 32,
-      "change_1d": -9.71,
-      "change_3d": -15.9,
-      "change_7d": -11.45,
-      "phase": "🟡 Neutraal",
-      "price": 0.0003766
-    },
-    "ACU": {
-      "score": 33,
-      "technical_score": 32,
-      "change_1d": -21.66,
-      "change_3d": -25.72,
-      "change_7d": -18.97,
-      "phase": "🟡 Neutraal",
-      "price": 0.07481
-    },
-    "APE": {
-      "score": 33,
-      "technical_score": 32,
-      "change_1d": -23.74,
-      "change_3d": -53.58,
-      "change_7d": -51.16,
-      "phase": "🟡 Neutraal",
-      "price": 0.03058
-    },
-    "G": {
-      "score": 33,
-      "technical_score": 32,
-      "change_1d": -21.1,
-      "change_3d": -30.74,
-      "change_7d": -28.22,
-      "phase": "🟡 Neutraal",
-      "price": 0.0018181
-    },
-    "CAP": {
-      "score": 33,
-      "technical_score": 27,
-      "change_1d": -4.93,
-      "change_3d": -10.11,
-      "change_7d": -6.89,
-      "phase": "🟡 Neutraal",
-      "price": 0.0788147
-    },
-    "INJ": {
-      "score": 33,
-      "technical_score": 22,
-      "change_1d": -26.63,
-      "change_3d": -25.74,
-      "change_7d": -26.07,
-      "phase": "🟡 Neutraal",
-      "price": 4.1774
-    },
-    "BCH": {
-      "score": 33,
-      "technical_score": 22,
-      "change_1d": -23.21,
-      "change_3d": -29.74,
-      "change_7d": -26.09,
-      "phase": "🟡 Neutraal",
-      "price": 139.25
-    },
-    "NOT": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -19.83,
-      "change_3d": -29.93,
-      "change_7d": -29.61,
-      "phase": "🟡 Neutraal",
-      "price": 0.00018321
-    },
-    "LAPTOP": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -21.49,
-      "change_3d": -28.18,
-      "change_7d": -41.44,
-      "phase": "🟡 Neutraal",
-      "price": 0.01012
-    },
-    "TWT": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -21.89,
-      "change_3d": -28.45,
-      "change_7d": -28.86,
-      "phase": "🟡 Neutraal",
-      "price": 0.19457
-    },
-    "MET": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -14.41,
-      "change_3d": -25.04,
-      "change_7d": -25.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.12322
-    },
-    "MANTA": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -17.64,
-      "change_3d": -26.97,
-      "change_7d": -24.52,
-      "phase": "🟡 Neutraal",
-      "price": 0.02268
-    },
-    "WIN": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -13.48,
-      "change_3d": -26.93,
-      "change_7d": -29.11,
-      "phase": "🟡 Neutraal",
-      "price": 3.5608e-05
-    },
-    "PONKE": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -13.71,
-      "change_3d": -22.42,
-      "change_7d": -23.66,
-      "phase": "🟡 Neutraal",
-      "price": 0.009159
-    },
-    "EDGE": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -12.7,
-      "change_3d": -17.06,
-      "change_7d": -13.35,
-      "phase": "🟡 Neutraal",
-      "price": 0.054766
-    },
-    "LAYER": {
-      "score": 32,
-      "technical_score": 36,
-      "change_1d": -19.9,
-      "change_3d": -30.58,
-      "change_7d": -33.84,
-      "phase": "🟡 Neutraal",
-      "price": 0.026648
-    },
-    "RAY": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -17.58,
-      "change_3d": -25.72,
-      "change_7d": -20.35,
-      "phase": "🟡 Neutraal",
-      "price": 0.933
-    },
-    "NPC": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -13.18,
-      "change_3d": -25.46,
-      "change_7d": -21.4,
-      "phase": "🟡 Neutraal",
-      "price": 0.00725
-    },
-    "AERO": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -18.34,
-      "change_3d": -28.37,
-      "change_7d": -23.74,
-      "phase": "🟡 Neutraal",
-      "price": 0.26534
-    },
-    "MON": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -7.33,
-      "change_3d": -16.44,
-      "change_7d": -22.03,
-      "phase": "🟡 Neutraal",
-      "price": 0.006839
-    },
-    "CC": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -9.38,
-      "change_3d": -19.1,
-      "change_7d": -12.68,
-      "phase": "🟡 Neutraal",
-      "price": 0.05818
-    },
-    "TAIKO": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -20.37,
-      "change_3d": -27.34,
-      "change_7d": -30.87,
-      "phase": "🟡 Neutraal",
-      "price": 0.03718
-    },
-    "LPT": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -19.28,
-      "change_3d": -25.09,
-      "change_7d": -23.16,
-      "phase": "🟡 Neutraal",
-      "price": 0.7342
-    },
-    "PHA": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -16.93,
-      "change_3d": -24.46,
-      "change_7d": -23.6,
-      "phase": "🟡 Neutraal",
-      "price": 0.019931
-    },
-    "JUP": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -21.32,
-      "change_3d": -27.8,
-      "change_7d": -26.23,
-      "phase": "🟡 Neutraal",
-      "price": 0.15993
-    },
-    "POL": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -14.12,
-      "change_3d": -23.19,
-      "change_7d": -22.81,
-      "phase": "🟡 Neutraal",
-      "price": 0.052989
-    },
-    "HNT": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -23.29,
-      "change_3d": -18.13,
-      "change_7d": -21.97,
-      "phase": "🟡 Neutraal",
-      "price": 0.15693
-    },
-    "WIF": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -21.57,
-      "change_3d": -22.68,
-      "change_7d": -21.48,
-      "phase": "🟡 Neutraal",
-      "price": 0.09889
-    },
-    "APT": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -19.03,
-      "change_3d": -20.35,
-      "change_7d": -18.05,
-      "phase": "🟡 Neutraal",
-      "price": 0.2787
-    },
-    "AKT": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -13.44,
-      "change_3d": -24.02,
-      "change_7d": -23.92,
-      "phase": "🟡 Neutraal",
-      "price": 0.33237
-    },
-    "RLC": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -17.34,
-      "change_3d": -21.4,
-      "change_7d": -18.85,
-      "phase": "🟡 Neutraal",
-      "price": 0.21853
-    },
-    "OP": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -18.94,
-      "change_3d": -22.58,
-      "change_7d": -13.93,
-      "phase": "🟡 Neutraal",
-      "price": 0.05254
-    },
-    "TRUST": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -20.62,
-      "change_3d": -33.22,
-      "change_7d": -21.33,
-      "phase": "🟡 Neutraal",
-      "price": 0.033743
-    },
-    "ENS": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -16.49,
-      "change_3d": -24.31,
-      "change_7d": -22.16,
-      "phase": "🟡 Neutraal",
-      "price": 2.3715
-    },
-    "LUNA": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -11.22,
-      "change_3d": -20.42,
-      "change_7d": -21.66,
-      "phase": "🟡 Neutraal",
-      "price": 3.2847e-05
-    },
-    "TREE": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -20.18,
-      "change_3d": -29.85,
-      "change_7d": -34.62,
-      "phase": "🟡 Neutraal",
-      "price": 0.016875
-    },
-    "BIGTIME": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -16.45,
-      "change_3d": -3.5,
-      "change_7d": -23.45,
-      "phase": "🟡 Neutraal",
-      "price": 0.003662
-    },
-    "ORCA": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -14.57,
-      "change_3d": -23.16,
-      "change_7d": -18.71,
-      "phase": "🟡 Neutraal",
-      "price": 0.91043
-    },
-    "YFI": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -16.05,
-      "change_3d": -21.76,
-      "change_7d": -19.39,
-      "phase": "🟡 Neutraal",
-      "price": 1144.8
-    },
-    "ZAMA": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -17.14,
-      "change_3d": -20.44,
-      "change_7d": -18.11,
-      "phase": "🟡 Neutraal",
-      "price": 0.039307
-    },
-    "SIGN": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -13.93,
-      "change_3d": -19.34,
-      "change_7d": -14.15,
-      "phase": "🟡 Neutraal",
-      "price": 0.006636
-    },
-    "CRO": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -13.54,
-      "change_3d": -18.88,
-      "change_7d": -22.05,
-      "phase": "🟡 Neutraal",
-      "price": 0.028129
-    },
-    "DEEP": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -25.39,
-      "change_3d": -28.77,
-      "change_7d": -26.19,
-      "phase": "🟡 Neutraal",
-      "price": 0.007712
-    },
-    "CETUS": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -16.48,
-      "change_3d": -20.18,
-      "change_7d": -19.23,
-      "phase": "🟡 Neutraal",
-      "price": 0.011015
-    },
-    "NMR": {
-      "score": 32,
-      "technical_score": 26,
-      "change_1d": -18.44,
-      "change_3d": -22.54,
-      "change_7d": -20.22,
-      "phase": "🟡 Neutraal",
-      "price": 5.1168
-    },
-    "ZBT": {
-      "score": 31,
-      "technical_score": 25,
-      "change_1d": -18.47,
-      "change_3d": -21.76,
-      "change_7d": -15.68,
-      "phase": "🟡 Neutraal",
-      "price": 0.038043
-    },
-    "SWELL": {
-      "score": 30,
-      "technical_score": 34,
-      "change_1d": -16.37,
-      "change_3d": -21.8,
-      "change_7d": -27.22,
-      "phase": "🟡 Neutraal",
-      "price": 0.0003235
-    },
-    "REQ": {
-      "score": 30,
-      "technical_score": 34,
-      "change_1d": -20.24,
-      "change_3d": -24.35,
-      "change_7d": -23.86,
-      "phase": "🟡 Neutraal",
-      "price": 0.028529
-    },
-    "VSN": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -7.89,
-      "change_3d": -14.58,
-      "change_7d": -1.15,
-      "phase": "🟡 Neutraal",
-      "price": 0.030019
-    },
-    "FLOCK": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -22.83,
-      "change_3d": -32.35,
-      "change_7d": -28.93,
-      "phase": "🟡 Neutraal",
-      "price": 0.017962
-    },
-    "SLP": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -16.56,
-      "change_3d": -23.31,
-      "change_7d": -20.02,
-      "phase": "🟡 Neutraal",
-      "price": 0.00029608
-    },
-    "KSM": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -16.47,
-      "change_3d": -26.16,
-      "change_7d": -24.01,
-      "phase": "🟡 Neutraal",
-      "price": 1.7173
-    },
-    "ARKM": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -19.61,
-      "change_3d": -23.36,
-      "change_7d": -19.62,
-      "phase": "🟡 Neutraal",
-      "price": 0.05015
-    },
-    "GAS": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -19.06,
-      "change_3d": -21.73,
-      "change_7d": -18.13,
-      "phase": "🟡 Neutraal",
-      "price": 0.7001
-    },
-    "GNO": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -19.46,
-      "change_3d": -23.17,
-      "change_7d": -17.73,
-      "phase": "🟡 Neutraal",
-      "price": 62.39
-    },
-    "MAV": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -16.3,
-      "change_3d": -25.63,
-      "change_7d": -21.06,
-      "phase": "🟡 Neutraal",
-      "price": 0.004664
-    },
-    "MTL": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -13.83,
-      "change_3d": -23.12,
-      "change_7d": -23.36,
-      "phase": "🟡 Neutraal",
-      "price": 0.14468
-    },
-    "FIDA": {
-      "score": 30,
-      "technical_score": 29,
-      "change_1d": -20.75,
-      "change_3d": -25.23,
-      "change_7d": -23.41,
-      "phase": "🟡 Neutraal",
-      "price": 0.008839
-    },
-    "PARTI": {
-      "score": 30,
-      "technical_score": 24,
-      "change_1d": -5.64,
-      "change_3d": -34.39,
-      "change_7d": -24.41,
-      "phase": "🟡 Neutraal",
-      "price": 0.026412
-    },
-    "ZRX": {
-      "score": 29,
-      "technical_score": 33,
-      "change_1d": -18.65,
-      "change_3d": -23.76,
-      "change_7d": -25.42,
-      "phase": "🟡 Neutraal",
-      "price": 0.053786
-    },
-    "AXIS": {
-      "score": 29,
-      "technical_score": 33,
-      "change_1d": -25.0,
-      "change_3d": -23.56,
-      "change_7d": -30.07,
-      "phase": "🟡 Neutraal",
-      "price": 0.047222
-    },
-    "AI": {
-      "score": 29,
-      "technical_score": 32,
-      "change_1d": -21.61,
-      "change_3d": -35.47,
-      "change_7d": -32.18,
-      "phase": "🟡 Neutraal",
-      "price": 0.008857
-    },
-    "VIRTUAL": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -22.58,
-      "change_3d": -32.54,
-      "change_7d": -31.01,
-      "phase": "🟡 Neutraal",
-      "price": 0.22404
-    },
-    "MORPHO": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -20.05,
-      "change_3d": -20.55,
-      "change_7d": -20.44,
-      "phase": "🟡 Neutraal",
-      "price": 1.16092
-    },
-    "BOME": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -28.56,
-      "change_3d": -35.35,
-      "change_7d": -24.58,
-      "phase": "🟡 Neutraal",
-      "price": 0.00031409
-    },
-    "THE": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -24.01,
-      "change_3d": -31.5,
-      "change_7d": -35.49,
-      "phase": "🟡 Neutraal",
-      "price": 0.01605
-    },
-    "PENDLE": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -20.04,
-      "change_3d": -26.33,
-      "change_7d": -23.68,
-      "phase": "🟡 Neutraal",
-      "price": 0.8066
-    },
-    "DODO": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -19.7,
-      "change_3d": -13.74,
-      "change_7d": -19.78,
-      "phase": "🟡 Neutraal",
-      "price": 0.030655
-    },
-    "ZKP": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -22.37,
-      "change_3d": -32.36,
-      "change_7d": -28.58,
-      "phase": "🟡 Neutraal",
-      "price": 0.016854
-    },
-    "KERNEL": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -18.17,
-      "change_3d": -26.39,
-      "change_7d": -21.27,
-      "phase": "🟡 Neutraal",
-      "price": 0.028551
-    },
-    "ELSA": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -6.38,
-      "change_3d": -13.95,
-      "change_7d": -25.63,
-      "phase": "🟡 Neutraal",
-      "price": 0.071886
-    },
-    "BAND": {
-      "score": 29,
-      "technical_score": 22,
-      "change_1d": -17.36,
-      "change_3d": -24.44,
-      "change_7d": -23.65,
-      "phase": "🟡 Neutraal",
-      "price": 0.10617
-    },
-    "ESP": {
-      "score": 28,
-      "technical_score": 31,
-      "change_1d": -7.66,
-      "change_3d": -9.86,
-      "change_7d": 16.82,
-      "phase": "🟡 Neutraal",
-      "price": 0.06905
-    },
-    "PROVE": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -12.14,
-      "change_3d": -24.43,
-      "change_7d": -22.21,
-      "phase": "🟡 Neutraal",
-      "price": 0.0917
-    },
-    "AXS": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.7,
-      "change_3d": -27.97,
-      "change_7d": -24.86,
-      "phase": "🟡 Neutraal",
-      "price": 0.4264
-    },
-    "ACH": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -16.07,
-      "change_3d": -21.32,
-      "change_7d": -20.22,
-      "phase": "🟡 Neutraal",
-      "price": 0.0025934
-    },
-    "WCT": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -15.77,
-      "change_3d": -23.32,
-      "change_7d": -20.25,
-      "phase": "🟡 Neutraal",
-      "price": 0.020105
-    },
-    "AIOZ": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -10.99,
-      "change_3d": -20.89,
-      "change_7d": -20.31,
-      "phase": "🟡 Neutraal",
-      "price": 0.051144
-    },
-    "AZTEC": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.97,
-      "change_3d": -27.96,
-      "change_7d": -25.91,
-      "phase": "🟡 Neutraal",
-      "price": 0.005493
-    },
-    "DUSK": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -18.44,
-      "change_3d": -23.85,
-      "change_7d": -23.79,
-      "phase": "🟡 Neutraal",
-      "price": 0.04218
-    },
-    "SUPER": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -13.96,
-      "change_3d": -23.99,
-      "change_7d": -22.7,
-      "phase": "🟡 Neutraal",
-      "price": 0.08042
-    },
-    "POPCAT": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -24.77,
-      "change_3d": -26.73,
-      "change_7d": -21.45,
-      "phase": "🟡 Neutraal",
-      "price": 0.019145
-    },
-    "ZEN": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -24.27,
-      "change_3d": -20.59,
-      "change_7d": -16.96,
-      "phase": "🟡 Neutraal",
-      "price": 2.746
-    },
-    "CSPR": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -10.53,
-      "change_3d": -16.96,
-      "change_7d": -18.01,
-      "phase": "🟡 Neutraal",
-      "price": 0.0013274
-    },
-    "MOG": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -13.23,
-      "change_3d": -23.71,
-      "change_7d": -22.22,
-      "phase": "🟡 Neutraal",
-      "price": 5.819e-08
-    },
-    "SCR": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -18.91,
-      "change_3d": -27.25,
-      "change_7d": -21.72,
-      "phase": "🟡 Neutraal",
-      "price": 0.011555
-    },
-    "TURBO": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -17.7,
-      "change_3d": -23.83,
-      "change_7d": -22.64,
-      "phase": "🟡 Neutraal",
-      "price": 0.0004009
-    },
-    "TRB": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.64,
-      "change_3d": -26.32,
-      "change_7d": -21.99,
-      "phase": "🟡 Neutraal",
-      "price": 9.206
-    },
-    "RSR": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -16.29,
-      "change_3d": -23.09,
-      "change_7d": -22.59,
-      "phase": "🟡 Neutraal",
-      "price": 0.0008672
-    },
-    "GMT": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -16.74,
-      "change_3d": -26.2,
-      "change_7d": -23.01,
-      "phase": "🟡 Neutraal",
-      "price": 0.003546
-    },
-    "ZORA": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.52,
-      "change_3d": -26.76,
-      "change_7d": -23.17,
-      "phase": "🟡 Neutraal",
-      "price": 0.002816
-    },
-    "ID": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -21.4,
-      "change_3d": -26.09,
-      "change_7d": -25.17,
-      "phase": "🟡 Neutraal",
-      "price": 0.013883
-    },
-    "ILV": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -14.03,
-      "change_3d": -20.74,
-      "change_7d": -20.03,
-      "phase": "🟡 Neutraal",
-      "price": 1.609
-    },
-    "RARE": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -14.62,
-      "change_3d": -17.36,
-      "change_7d": -13.53,
-      "phase": "🟡 Neutraal",
-      "price": 0.008506
-    },
-    "WAL": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -18.47,
-      "change_3d": -21.97,
-      "change_7d": -19.16,
-      "phase": "🟡 Neutraal",
-      "price": 0.016202
-    },
-    "CATI": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.44,
-      "change_3d": -24.99,
-      "change_7d": -26.19,
-      "phase": "🟡 Neutraal",
-      "price": 0.025333
-    },
-    "LQTY": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -20.36,
-      "change_3d": -28.45,
-      "change_7d": -22.51,
-      "phase": "🟡 Neutraal",
-      "price": 0.09403
-    },
-    "NOS": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -15.38,
-      "change_3d": -23.84,
-      "change_7d": -20.96,
-      "phase": "🟡 Neutraal",
-      "price": 0.21749
-    },
-    "GOAT": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -18.35,
-      "change_3d": -23.29,
-      "change_7d": -20.7,
-      "phase": "🟡 Neutraal",
-      "price": 0.008183
-    },
-    "ZIL": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -22.93,
-      "change_3d": -28.43,
-      "change_7d": -23.97,
-      "phase": "🟡 Neutraal",
-      "price": 0.0005702
-    },
-    "API3": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -17.87,
-      "change_3d": -26.39,
-      "change_7d": -24.12,
-      "phase": "🟡 Neutraal",
-      "price": 0.12159
-    },
-    "SSV": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -9.83,
-      "change_3d": -17.53,
-      "change_7d": -32.02,
-      "phase": "🟡 Neutraal",
-      "price": 1.6761
-    },
-    "COW": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -18.64,
-      "change_3d": -22.71,
-      "change_7d": -18.41,
-      "phase": "🟡 Neutraal",
-      "price": 0.07028
-    },
-    "SAND": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.65,
-      "change_3d": -25.87,
-      "change_7d": -22.63,
-      "phase": "🟡 Neutraal",
-      "price": 0.023323
-    },
-    "EDEN": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.52,
-      "change_3d": -24.34,
-      "change_7d": -24.07,
-      "phase": "🟡 Neutraal",
-      "price": 0.029536
-    },
-    "IOST": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -21.7,
-      "change_3d": -27.0,
-      "change_7d": -26.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.0003934
-    },
-    "METIS": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -16.75,
-      "change_3d": -21.78,
-      "change_7d": -21.26,
-      "phase": "🟡 Neutraal",
-      "price": 1.5298
-    },
-    "PEOPLE": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -24.63,
-      "change_3d": -32.97,
-      "change_7d": -28.01,
-      "phase": "🟡 Neutraal",
-      "price": 0.0031468
-    },
-    "BREV": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -14.29,
-      "change_3d": -22.06,
-      "change_7d": -23.08,
-      "phase": "🟡 Neutraal",
-      "price": 0.0388
-    },
-    "MOVE": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -20.59,
-      "change_3d": -22.79,
-      "change_7d": -32.34,
-      "phase": "🟡 Neutraal",
-      "price": 0.003167
-    },
-    "REZ": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -16.05,
-      "change_3d": -26.46,
-      "change_7d": -8.61,
-      "phase": "🟡 Neutraal",
-      "price": 0.0019305
-    },
-    "SXT": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -22.91,
-      "change_3d": -27.11,
-      "change_7d": -14.28,
-      "phase": "🟡 Neutraal",
-      "price": 0.006199
-    },
-    "ENJ": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -17.84,
-      "change_3d": -23.95,
-      "change_7d": -22.89,
-      "phase": "🟡 Neutraal",
-      "price": 0.012975
-    },
     "TREAD": {
       "score": 28,
       "technical_score": 26,
-      "change_1d": -17.89,
-      "change_3d": -17.56,
-      "change_7d": -14.28,
+      "change_1d": -14.01,
+      "change_3d": -25.64,
+      "change_7d": -13.03,
       "phase": "🟡 Neutraal",
-      "price": 1.05982
-    },
-    "F": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -14.74,
-      "change_3d": -23.55,
-      "change_7d": -20.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.00153
-    },
-    "XTZ": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -15.94,
-      "change_3d": -22.12,
-      "change_7d": -21.08,
-      "phase": "🟡 Neutraal",
-      "price": 0.16233
-    },
-    "AIXBT": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -20.92,
-      "change_3d": -25.67,
-      "change_7d": -22.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.008549
-    },
-    "ARPA": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -14.42,
-      "change_3d": -19.27,
-      "change_7d": -17.92,
-      "phase": "🟡 Neutraal",
-      "price": 0.0056301
-    },
-    "GLMR": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -17.01,
-      "change_3d": -22.38,
-      "change_7d": -24.19,
-      "phase": "🟡 Neutraal",
-      "price": 0.004128
-    },
-    "C98": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -24.07,
-      "change_3d": -27.27,
-      "change_7d": -23.96,
-      "phase": "🟡 Neutraal",
-      "price": 0.005898
-    },
-    "DYM": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -21.37,
-      "change_3d": -29.29,
-      "change_7d": -25.93,
-      "phase": "🟡 Neutraal",
-      "price": 0.007096
-    },
-    "SNX": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -19.94,
-      "change_3d": -27.96,
-      "change_7d": -24.5,
-      "phase": "🟡 Neutraal",
-      "price": 0.09534
-    },
-    "WOO": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -16.07,
-      "change_3d": -21.73,
-      "change_7d": -21.6,
-      "phase": "🟡 Neutraal",
-      "price": 0.006073
-    },
-    "AUCTION": {
-      "score": 28,
-      "technical_score": 26,
-      "change_1d": -20.25,
-      "change_3d": -26.54,
-      "change_7d": -28.47,
-      "phase": "🟡 Neutraal",
-      "price": 1.7104
-    },
-    "KNC": {
-      "score": 27,
-      "technical_score": 30,
-      "change_1d": -19.29,
-      "change_3d": -20.02,
-      "change_7d": -19.36,
-      "phase": "🟡 Neutraal",
-      "price": 0.06789
+      "price": 1.02617
     },
     "PNT": {
       "score": 27,
       "technical_score": 30,
-      "change_1d": -7.67,
-      "change_3d": -12.18,
-      "change_7d": -17.61,
+      "change_1d": -7.04,
+      "change_3d": -11.16,
+      "change_7d": -16.22,
       "phase": "🟡 Neutraal",
-      "price": 0.01604
+      "price": 0.015937
     },
     "QKC": {
       "score": 27,
       "technical_score": 30,
-      "change_1d": -16.52,
-      "change_3d": -23.58,
-      "change_7d": -23.97,
+      "change_1d": -3.76,
+      "change_3d": -24.28,
+      "change_7d": -22.84,
       "phase": "🟡 Neutraal",
-      "price": 0.0013239
+      "price": 0.001321
     },
-    "TNSR": {
-      "score": 27,
-      "technical_score": 25,
-      "change_1d": -21.66,
-      "change_3d": -29.54,
-      "change_7d": -25.07,
-      "phase": "🟡 Neutraal",
-      "price": 0.01232
-    },
-    "FLUID": {
-      "score": 27,
-      "technical_score": 25,
-      "change_1d": -24.0,
-      "change_3d": -33.39,
-      "change_7d": -30.97,
-      "phase": "🟡 Neutraal",
-      "price": 0.9265
-    },
-    "MANA": {
-      "score": 26,
-      "technical_score": 29,
-      "change_1d": -12.52,
-      "change_3d": -18.6,
-      "change_7d": -17.35,
-      "phase": "🟡 Neutraal",
-      "price": 0.042263
-    },
-    "RON": {
-      "score": 26,
-      "technical_score": 29,
-      "change_1d": -20.59,
-      "change_3d": -27.46,
-      "change_7d": -23.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.023643
-    },
-    "BANANA": {
-      "score": 26,
-      "technical_score": 29,
-      "change_1d": -22.14,
-      "change_3d": -25.09,
-      "change_7d": -15.86,
-      "phase": "🟡 Neutraal",
-      "price": 1.858
-    },
-    "ALLO": {
-      "score": 26,
-      "technical_score": 29,
-      "change_1d": -23.08,
-      "change_3d": -21.72,
-      "change_7d": -19.95,
-      "phase": "🟡 Neutraal",
-      "price": 0.081642
-    },
-    "LRC": {
-      "score": 26,
-      "technical_score": 29,
-      "change_1d": -14.9,
-      "change_3d": -15.51,
-      "change_7d": -14.73,
-      "phase": "🟡 Neutraal",
-      "price": 0.004757
-    },
-    "WAXP": {
-      "score": 26,
-      "technical_score": 29,
-      "change_1d": -14.6,
-      "change_3d": -22.18,
-      "change_7d": -23.78,
-      "phase": "🟡 Neutraal",
-      "price": 0.0024154
-    },
-    "POND": {
-      "score": 26,
-      "technical_score": 24,
-      "change_1d": -4.24,
-      "change_3d": 3.27,
-      "change_7d": 1.2,
-      "phase": "🟡 Neutraal",
-      "price": 0.0008
-    },
-    "KNTQ": {
-      "score": 26,
-      "technical_score": 24,
-      "change_1d": -10.69,
-      "change_3d": -23.37,
-      "change_7d": 0.94,
-      "phase": "🟡 Neutraal",
-      "price": 0.1747
-    },
-    "LIGHTER": {
-      "score": 26,
-      "technical_score": 19,
-      "change_1d": -18.12,
-      "change_3d": -30.52,
-      "change_7d": -22.73,
-      "phase": "🟡 Neutraal",
-      "price": 1.8162
-    },
-    "FLOKI": {
-      "score": 26,
-      "technical_score": 19,
-      "change_1d": -13.09,
-      "change_3d": -20.3,
-      "change_7d": -17.77,
-      "phase": "🟡 Neutraal",
-      "price": 1.2015e-05
-    },
-    "XAN": {
-      "score": 26,
-      "technical_score": 19,
-      "change_1d": -27.81,
-      "change_3d": -22.89,
-      "change_7d": -12.97,
-      "phase": "🟡 Neutraal",
-      "price": 0.0060704
-    },
-    "PLUME": {
-      "score": 26,
-      "technical_score": 19,
-      "change_1d": -15.43,
-      "change_3d": -21.37,
-      "change_7d": -19.37,
-      "phase": "🟡 Neutraal",
-      "price": 0.0075077
-    },
-    "MANTRA": {
-      "score": 26,
-      "technical_score": 19,
-      "change_1d": -11.14,
-      "change_3d": -23.1,
-      "change_7d": -22.65,
-      "phase": "🟡 Neutraal",
-      "price": 0.001475
-    },
-    "SUSHI": {
+    "ELSA": {
       "score": 25,
       "technical_score": 22,
-      "change_1d": -25.83,
-      "change_3d": -27.23,
-      "change_7d": -22.51,
-      "phase": "🟡 Neutraal",
-      "price": 0.10129
-    },
-    "CROSS": {
-      "score": 25,
-      "technical_score": 22,
-      "change_1d": -20.61,
-      "change_3d": -18.83,
-      "change_7d": -14.46,
-      "phase": "🟡 Neutraal",
-      "price": 0.096212
-    },
-    "NIL": {
-      "score": 25,
-      "technical_score": 22,
-      "change_1d": -23.25,
-      "change_3d": -28.3,
-      "change_7d": -26.96,
-      "phase": "🟡 Neutraal",
-      "price": 0.027544
-    },
-    "MOCA": {
-      "score": 25,
-      "technical_score": 22,
-      "change_1d": -14.88,
-      "change_3d": -24.85,
-      "change_7d": -21.77,
-      "phase": "🟡 Neutraal",
-      "price": 0.003867
-    },
-    "AEVO": {
-      "score": 25,
-      "technical_score": 22,
-      "change_1d": -20.34,
-      "change_3d": -25.26,
-      "change_7d": -24.92,
-      "phase": "🟡 Neutraal",
-      "price": 0.010819
-    },
-    "AGLD": {
-      "score": 25,
-      "technical_score": 22,
-      "change_1d": -24.45,
-      "change_3d": -30.14,
-      "change_7d": -29.41,
-      "phase": "🟡 Neutraal",
-      "price": 0.08455
-    },
-    "SLX": {
-      "score": 25,
-      "technical_score": 22,
-      "change_1d": -22.3,
-      "change_3d": -33.05,
-      "change_7d": -42.72,
-      "phase": "🟡 Neutraal",
-      "price": 0.01704
-    },
-    "SHELL": {
-      "score": 25,
-      "technical_score": 22,
-      "change_1d": -22.82,
-      "change_3d": -29.88,
-      "change_7d": -25.88,
-      "phase": "🟡 Neutraal",
-      "price": 0.018593
-    },
-    "CYBER": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -17.84,
-      "change_3d": -19.59,
-      "change_7d": -19.66,
-      "phase": "🟡 Neutraal",
-      "price": 0.14051
-    },
-    "ZKC": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -14.74,
-      "change_3d": -22.68,
-      "change_7d": -22.3,
-      "phase": "🟡 Neutraal",
-      "price": 0.015021
-    },
-    "NEWT": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -16.01,
-      "change_3d": -22.86,
-      "change_7d": -21.54,
-      "phase": "🟡 Neutraal",
-      "price": 0.024604
-    },
-    "UMA": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -19.3,
-      "change_3d": -25.24,
-      "change_7d": -23.34,
-      "phase": "🟡 Neutraal",
-      "price": 0.15914
-    },
-    "DIA": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -16.35,
-      "change_3d": -24.78,
-      "change_7d": -21.34,
-      "phase": "🟡 Neutraal",
-      "price": 0.0817
-    },
-    "ME": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -19.49,
-      "change_3d": -26.66,
-      "change_7d": -31.64,
-      "phase": "🟡 Neutraal",
-      "price": 0.02291
-    },
-    "WMTX": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -4.74,
-      "change_3d": -4.43,
-      "change_7d": -3.21,
-      "phase": "🟡 Neutraal",
-      "price": 0.013619
-    },
-    "XAI": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -18.64,
-      "change_3d": -25.01,
-      "change_7d": -22.44,
-      "phase": "🟡 Neutraal",
-      "price": 0.0036234
-    },
-    "RPL": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -16.18,
-      "change_3d": -22.51,
-      "change_7d": -19.29,
-      "phase": "🟡 Neutraal",
-      "price": 0.9022
-    },
-    "CELO": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -19.2,
-      "change_3d": -26.24,
-      "change_7d": -26.45,
-      "phase": "🟡 Neutraal",
-      "price": 0.039448
-    },
-    "1INCH": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -15.55,
-      "change_3d": -21.25,
-      "change_7d": -21.55,
-      "phase": "🟡 Neutraal",
-      "price": 0.039754
-    },
-    "XYO": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -9.68,
-      "change_3d": -21.58,
-      "change_7d": -24.85,
-      "phase": "🟡 Neutraal",
-      "price": 0.0016878
-    },
-    "LMWR": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -14.08,
-      "change_3d": -17.74,
-      "change_7d": -20.93,
-      "phase": "🟡 Neutraal",
-      "price": 0.00434
-    },
-    "BNT": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -17.11,
-      "change_3d": -21.74,
-      "change_7d": -20.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.15448
-    },
-    "ASTR": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -13.3,
-      "change_3d": -21.6,
-      "change_7d": -21.01,
-      "phase": "🟡 Neutraal",
-      "price": 0.0031867
-    },
-    "MASK": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -17.82,
-      "change_3d": -21.13,
-      "change_7d": -19.63,
-      "phase": "🟡 Neutraal",
-      "price": 0.19319
-    },
-    "SOLV": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -21.3,
-      "change_3d": -22.36,
-      "change_7d": -23.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.0028414
-    },
-    "NEX": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -8.39,
+      "change_1d": -1.25,
       "change_3d": -16.52,
-      "change_7d": -15.33,
+      "change_7d": -29.53,
       "phase": "🟡 Neutraal",
-      "price": 4.1e-07
-    },
-    "CTK": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -17.14,
-      "change_3d": -25.37,
-      "change_7d": -22.85,
-      "phase": "🟡 Neutraal",
-      "price": 0.04686
-    },
-    "CTSI": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -18.28,
-      "change_3d": -23.76,
-      "change_7d": -23.67,
-      "phase": "🟡 Neutraal",
-      "price": 0.013846
-    },
-    "YGG": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -18.08,
-      "change_3d": -23.1,
-      "change_7d": -17.33,
-      "phase": "🟡 Neutraal",
-      "price": 0.015061
-    },
-    "GIGA": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -10.04,
-      "change_3d": -19.37,
-      "change_7d": -18.25,
-      "phase": "🟡 Neutraal",
-      "price": 0.0009789
-    },
-    "UP": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -18.4,
-      "change_3d": -28.17,
-      "change_7d": -30.48,
-      "phase": "🟡 Neutraal",
-      "price": 0.024959
+      "price": 0.071472
     },
     "FTT": {
       "score": 24,
       "technical_score": 26,
-      "change_1d": -18.8,
-      "change_3d": -27.72,
-      "change_7d": -27.45,
+      "change_1d": -20.93,
+      "change_3d": -29.68,
+      "change_7d": -30.02,
       "phase": "🟡 Neutraal",
-      "price": 0.1217
-    },
-    "BTT": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -11.08,
-      "change_3d": -11.55,
-      "change_7d": -13.36,
-      "phase": "🟡 Neutraal",
-      "price": 2.4453e-07
-    },
-    "QUID": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -19.34,
-      "change_3d": -20.32,
-      "change_7d": -22.87,
-      "phase": "🟡 Neutraal",
-      "price": 0.028
-    },
-    "FOLD": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -19.17,
-      "change_3d": -27.96,
-      "change_7d": -26.67,
-      "phase": "🟡 Neutraal",
-      "price": 0.018835
-    },
-    "CTC": {
-      "score": 24,
-      "technical_score": 26,
-      "change_1d": -13.55,
-      "change_3d": -21.6,
-      "change_7d": -18.28,
-      "phase": "🟡 Neutraal",
-      "price": 0.04529
-    },
-    "BAT": {
-      "score": 22,
-      "technical_score": 19,
-      "change_1d": -14.36,
-      "change_3d": -22.17,
-      "change_7d": -20.44,
-      "phase": "🟡 Neutraal",
-      "price": 0.05246
-    },
-    "SAGA": {
-      "score": 22,
-      "technical_score": 19,
-      "change_1d": -16.23,
-      "change_3d": -26.2,
-      "change_7d": -24.95,
-      "phase": "🟡 Neutraal",
-      "price": 0.009455
-    },
-    "GLM": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -13.56,
-      "change_3d": -22.65,
-      "change_7d": -24.68,
-      "phase": "🟡 Neutraal",
-      "price": 0.06517
-    },
-    "CELR": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -17.78,
-      "change_3d": -23.56,
-      "change_7d": -21.11,
-      "phase": "🟡 Neutraal",
-      "price": 0.0013072
-    },
-    "THQ": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -26.47,
-      "change_3d": -42.67,
-      "change_7d": -46.57,
-      "phase": "🟡 Neutraal",
-      "price": 0.003515
-    },
-    "ARK": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -22.22,
-      "change_3d": -23.91,
-      "change_7d": -27.95,
-      "phase": "🟡 Neutraal",
-      "price": 0.0845
-    },
-    "ENSO": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -22.23,
-      "change_3d": -25.41,
-      "change_7d": -21.58,
-      "phase": "🟡 Neutraal",
-      "price": 0.2536
-    },
-    "FLUX": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -20.72,
-      "change_3d": -28.47,
-      "change_7d": -29.67,
-      "phase": "🟡 Neutraal",
-      "price": 0.032492
-    },
-    "FRAX": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -18.56,
-      "change_3d": -23.08,
-      "change_7d": -20.81,
-      "phase": "🟡 Neutraal",
-      "price": 0.13651
-    },
-    "GMX": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -24.1,
-      "change_3d": -26.23,
-      "change_7d": -25.5,
-      "phase": "🟡 Neutraal",
-      "price": 5.7368
-    },
-    "T": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -18.52,
-      "change_3d": -26.44,
-      "change_7d": -26.98,
-      "phase": "🟡 Neutraal",
-      "price": 0.00257
-    },
-    "PUNDIX": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -17.63,
-      "change_3d": -24.6,
-      "change_7d": -22.27,
-      "phase": "🟡 Neutraal",
-      "price": 0.05242
-    },
-    "BLEND": {
-      "score": 21,
-      "technical_score": 22,
-      "change_1d": -23.59,
-      "change_3d": -27.76,
-      "change_7d": -26.69,
-      "phase": "🟡 Neutraal",
-      "price": 0.02909
-    },
-    "CAT": {
-      "score": 18,
-      "technical_score": 19,
-      "change_1d": -16.73,
-      "change_3d": -29.42,
-      "change_7d": -19.01,
-      "phase": "🟡 Neutraal",
-      "price": 9.476e-07
-    },
-    "IMU": {
-      "score": 18,
-      "technical_score": 19,
-      "change_1d": -8.7,
-      "change_3d": -14.51,
-      "change_7d": -15.23,
-      "phase": "🟡 Neutraal",
-      "price": 0.0009494
-    },
-    "PUFFER": {
-      "score": 15,
-      "technical_score": 15,
-      "change_1d": -22.87,
-      "change_3d": -35.09,
-      "change_7d": -35.29,
-      "phase": "🟡 Neutraal",
-      "price": 0.011
+      "price": 0.11604
     }
   },
-  "last_digest": "2026-12-05-17",
+  "last_digest": "2026-12-06-02",
   "last_event_alerts": {
     "TRUMP": "2026-08-28T16:20:34.067008+02:00",
     "TURBO": "2026-08-29T17:57:50.410716+02:00",
@@ -3894,61 +3894,6 @@
     "VET": "2026-09-01T16:21:49.491490+02:00"
   },
   "forecast_history": [
-    {
-      "created_at": "2026-10-15T20:25:39.782663+02:00",
-      "target_at": "2026-10-18T20:25:39.782663+02:00",
-      "asset": "TIA",
-      "start_price": 0.52182,
-      "bias": "🟢 Bullish",
-      "confidence": 78,
-      "low_pct": -5.4,
-      "high_pct": 18.1,
-      "actual_pct": 1.46
-    },
-    {
-      "created_at": "2026-10-15T20:25:39.782663+02:00",
-      "target_at": "2026-10-18T20:25:39.782663+02:00",
-      "asset": "XPL",
-      "start_price": 0.076503,
-      "bias": "🟢 Bullish",
-      "confidence": 78,
-      "low_pct": -4.9,
-      "high_pct": 16.3,
-      "actual_pct": -13.92
-    },
-    {
-      "created_at": "2026-10-15T20:25:39.782663+02:00",
-      "target_at": "2026-10-18T20:25:39.782663+02:00",
-      "asset": "PYTH",
-      "start_price": 0.082183,
-      "bias": "🟢 Bullish",
-      "confidence": 70,
-      "low_pct": -11.7,
-      "high_pct": 27.3,
-      "actual_pct": -21.78
-    },
-    {
-      "created_at": "2026-10-15T20:25:39.782663+02:00",
-      "target_at": "2026-10-18T20:25:39.782663+02:00",
-      "asset": "AVA",
-      "start_price": 0.24015,
-      "bias": "🟢 Bullish",
-      "confidence": 67,
-      "low_pct": -12.5,
-      "high_pct": 26.5,
-      "actual_pct": 20.43
-    },
-    {
-      "created_at": "2026-10-15T20:25:39.782663+02:00",
-      "target_at": "2026-10-18T20:25:39.782663+02:00",
-      "asset": "INIT",
-      "start_price": 0.116012,
-      "bias": "🟢 Bullish",
-      "confidence": 75,
-      "low_pct": -2.4,
-      "high_pct": 14.4,
-      "actual_pct": -7.51
-    },
     {
       "created_at": "2026-10-16T13:40:24.149948+02:00",
       "target_at": "2026-10-19T13:40:24.149948+02:00",
@@ -9393,6 +9338,61 @@
       "low_pct": -13.3,
       "high_pct": 13.3,
       "actual_pct": null
+    },
+    {
+      "created_at": "2026-12-06T02:04:15.481534+01:00",
+      "target_at": "2026-12-09T02:04:15.481534+01:00",
+      "asset": "USDC",
+      "start_price": 0.9269,
+      "bias": "🟡 Sideways / onzeker",
+      "confidence": 57,
+      "low_pct": -1.3,
+      "high_pct": 1.3,
+      "actual_pct": null
+    },
+    {
+      "created_at": "2026-12-06T02:04:15.481534+01:00",
+      "target_at": "2026-12-09T02:04:15.481534+01:00",
+      "asset": "SOMI",
+      "start_price": 0.11159,
+      "bias": "🟡 Sideways / onzeker",
+      "confidence": 50,
+      "low_pct": -10.3,
+      "high_pct": 10.3,
+      "actual_pct": null
+    },
+    {
+      "created_at": "2026-12-06T02:04:15.481534+01:00",
+      "target_at": "2026-12-09T02:04:15.481534+01:00",
+      "asset": "MERL",
+      "start_price": 0.026999,
+      "bias": "🟡 Sideways / onzeker",
+      "confidence": 51,
+      "low_pct": -19.5,
+      "high_pct": 19.5,
+      "actual_pct": null
+    },
+    {
+      "created_at": "2026-12-06T02:04:15.481534+01:00",
+      "target_at": "2026-12-09T02:04:15.481534+01:00",
+      "asset": "MEGA",
+      "start_price": 0.03617,
+      "bias": "🟡 Sideways / onzeker",
+      "confidence": 48,
+      "low_pct": -12.6,
+      "high_pct": 12.6,
+      "actual_pct": null
+    },
+    {
+      "created_at": "2026-12-06T02:04:15.481534+01:00",
+      "target_at": "2026-12-09T02:04:15.481534+01:00",
+      "asset": "CT",
+      "start_price": 0.13032,
+      "bias": "🟡 Sideways / onzeker",
+      "confidence": 48,
+      "low_pct": -10.4,
+      "high_pct": 10.4,
+      "actual_pct": null
     }
   ],
   "last_fast_alerts": {
@@ -12574,7 +12574,7 @@
       "first_status": "auction"
     }
   },
-  "last_market_poll_at": "2026-12-06T01:51:26.191304+01:00",
+  "last_market_poll_at": "2026-12-06T02:03:26.918208+01:00",
   "last_market_statuses": {
     "FUN-EUR": "trading",
     "CAP-EUR": "trading",
