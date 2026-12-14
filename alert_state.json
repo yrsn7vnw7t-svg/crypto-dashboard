@@ -9452,7 +9452,8 @@
     "ZORA:early": "2026-11-30T13:09:19.548690+01:00",
     "CHILLGUY:early": "2026-12-06T09:42:25.375822+01:00",
     "MOG:fast": "2026-12-13T02:28:07.676121+01:00",
-    "SQD:fast": "2026-12-13T15:56:49.055586+01:00"
+    "SQD:fast": "2026-12-13T15:56:49.055586+01:00",
+    "STRN:early": "2026-12-15T00:13:47.158502+01:00"
   },
   "known_markets": [
     "0G-EUR",
@@ -9613,11 +9614,9 @@
     "GAS-EUR",
     "GIGA-EUR",
     "GLM-EUR",
-    "GLMR-EUR",
     "GMT-EUR",
     "GMX-EUR",
     "GNO-EUR",
-    "GNS-EUR",
     "GOAT-EUR",
     "GRAM-EUR",
     "GRASS-EUR",
@@ -9627,7 +9626,6 @@
     "GWEI-EUR",
     "HAEDAL-EUR",
     "HBAR-EUR",
-    "HEI-EUR",
     "HFT-EUR",
     "HMSTR-EUR",
     "HNT-EUR",
@@ -9700,7 +9698,6 @@
     "MOODENG-EUR",
     "MORPHO-EUR",
     "MOVE-EUR",
-    "MOVR-EUR",
     "MTL-EUR",
     "NEAR-EUR",
     "NEIRO-EUR",
@@ -9878,7 +9875,7 @@
     "ZRX-EUR"
   ],
   "seen_news": {},
-  "last_any_fast_alert": "2026-12-13T15:56:49.055586+01:00",
+  "last_any_fast_alert": "2026-12-15T00:13:47.158502+01:00",
   "seen_news_urls": [
     "https://bravenewcoin.com/sponsored/article/memetoro-presale-review-why-memetoro-is-considered-the-best-crypto-presale-2026-open-source-memecoin-launchpad",
     "https://www.ibtimes.co.uk/hunter-biden-laptop-coin-launch-base-network-1818343",
@@ -10527,13 +10524,12 @@
     "G-EUR",
     "GALA-EUR",
     "GAS-EUR",
+    "GEN-EUR",
     "GIGA-EUR",
     "GLM-EUR",
-    "GLMR-EUR",
     "GMT-EUR",
     "GMX-EUR",
     "GNO-EUR",
-    "GNS-EUR",
     "GOAT-EUR",
     "GRAM-EUR",
     "GRASS-EUR",
@@ -10543,7 +10539,6 @@
     "GWEI-EUR",
     "HAEDAL-EUR",
     "HBAR-EUR",
-    "HEI-EUR",
     "HFT-EUR",
     "HMSTR-EUR",
     "HNT-EUR",
@@ -10616,7 +10611,6 @@
     "MOODENG-EUR",
     "MORPHO-EUR",
     "MOVE-EUR",
-    "MOVR-EUR",
     "MTL-EUR",
     "NEAR-EUR",
     "NEIRO-EUR",
@@ -10803,7 +10797,8 @@
     "XTEN-EUR",
     "AF-EUR",
     "ANTS-EUR",
-    "STRN-EUR"
+    "STRN-EUR",
+    "GEN-EUR"
   ],
   "market_status_first_seen": {
     "FUN-EUR": {
@@ -12573,9 +12568,13 @@
     "STRN-EUR": {
       "first_seen": "2026-12-01T21:46:33.186473+01:00",
       "first_status": "auction"
+    },
+    "GEN-EUR": {
+      "first_seen": "2026-12-15T00:12:59.954420+01:00",
+      "first_status": "auction"
     }
   },
-  "last_market_poll_at": "2026-12-14T10:00:45.914499+01:00",
+  "last_market_poll_at": "2026-12-15T00:12:59.954420+01:00",
   "last_market_statuses": {
     "FUN-EUR": "trading",
     "CAP-EUR": "trading",
@@ -12597,6 +12596,7 @@
     "AVAX-EUR": "trading",
     "IMX-EUR": "trading",
     "BABY-EUR": "trading",
+    "GEN-EUR": "auction",
     "IOST-EUR": "trading",
     "USELESS-EUR": "trading",
     "GROVE-EUR": "trading",
@@ -12677,12 +12677,11 @@
     "REZ-EUR": "trading",
     "BLUR-EUR": "trading",
     "RARE-EUR": "trading",
-    "MOVR-EUR": "trading",
     "CFG-EUR": "trading",
     "JUP-EUR": "trading",
     "SOL-EUR": "trading",
     "VERONA-EUR": "trading",
-    "AF-EUR": "auction",
+    "AF-EUR": "halted",
     "GRAM-EUR": "trading",
     "GAS-EUR": "trading",
     "MEME-EUR": "trading",
@@ -12738,7 +12737,6 @@
     "CELR-EUR": "trading",
     "AGLD-EUR": "trading",
     "FLUID-EUR": "trading",
-    "GNS-EUR": "trading",
     "EDEN-EUR": "trading",
     "FIL-EUR": "trading",
     "RAY-EUR": "trading",
@@ -12806,7 +12804,6 @@
     "BIRB-EUR": "trading",
     "ANTS-EUR": "trading",
     "BEAM-EUR": "trading",
-    "HEI-EUR": "trading",
     "VIRTUAL-EUR": "trading",
     "WOO-EUR": "trading",
     "STRK-EUR": "trading",
@@ -12876,7 +12873,6 @@
     "XDC-EUR": "trading",
     "ARB-EUR": "trading",
     "PARTI-EUR": "trading",
-    "GLMR-EUR": "trading",
     "ZRX-EUR": "trading",
     "NMR-EUR": "trading",
     "LINEA-EUR": "trading",
