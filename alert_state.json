@@ -9585,6 +9585,7 @@
     "G-EUR",
     "GALA-EUR",
     "GAS-EUR",
+    "GEN-EUR",
     "GIGA-EUR",
     "GLM-EUR",
     "GMT-EUR",
@@ -10309,7 +10310,8 @@
     "XTEN-EUR",
     "CLEAR-EUR",
     "ANTS-EUR",
-    "STRN-EUR"
+    "STRN-EUR",
+    "GEN-EUR"
   ],
   "market_first_seen": {
     "CNPY-EUR": "2026-09-10T15:04:24.917605+02:00",
@@ -10326,7 +10328,8 @@
     "CLEAR-EUR": "2026-12-01T21:46:33.186473+01:00",
     "EUROP-EUR": "2026-12-07T21:53:37.931346+01:00",
     "ANTS-EUR": "2026-12-08T17:56:02.794976+01:00",
-    "STRN-EUR": "2026-12-09T18:02:22.169842+01:00"
+    "STRN-EUR": "2026-12-09T18:02:22.169842+01:00",
+    "GEN-EUR": "2026-12-15T17:57:49.228749+01:00"
   },
   "listing_watch_alerts": {
     "TREAD-EUR:breakout": "2026-09-16T18:59:15.144960+02:00"
@@ -12547,7 +12550,7 @@
       "first_status": "auction"
     }
   },
-  "last_market_poll_at": "2026-12-15T07:51:31.023218+01:00",
+  "last_market_poll_at": "2026-12-15T17:57:49.228749+01:00",
   "last_market_statuses": {
     "FUN-EUR": "trading",
     "CAP-EUR": "trading",
@@ -12569,7 +12572,7 @@
     "AVAX-EUR": "trading",
     "IMX-EUR": "trading",
     "BABY-EUR": "trading",
-    "GEN-EUR": "auction",
+    "GEN-EUR": "trading",
     "IOST-EUR": "trading",
     "USELESS-EUR": "trading",
     "GROVE-EUR": "trading",
